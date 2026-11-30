@@ -1,0 +1,25 @@
+{
+ "label": "de_r2",
+ "id": "de-drama-kleist",
+ "chunks": 3,
+ "seconds": 14.1,
+ "status": {
+  "tagged": 3,
+  "repaired": 0,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 0,
+ "first_problems": [],
+ "well_formed": true,
+ "valid": true,
+ "errors": [],
+ "text_identical": true,
+ "ent_f1": 0.0,
+ "str_f1": 0.974,
+ "usage": {
+  "prompt": 7601,
+  "completion": 2946,
+  "cached": 6912,
+  "calls": 3
+ }
+}

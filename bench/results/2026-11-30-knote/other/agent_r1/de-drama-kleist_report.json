@@ -1,0 +1,215 @@
+{
+ "id": "de-drama-kleist",
+ "tei_agent_version": "0.1.4",
+ "model": "deepseek-flash",
+ "lang": "de",
+ "genre": "drama",
+ "presets": [],
+ "accepted": [],
+ "hints": false,
+ "chars": 6081,
+ "gold_blocks": 14,
+ "seconds": 38.7,
+ "detected": {
+  "genre": "drama",
+  "langs": [
+   "de"
+  ]
+ },
+ "gold_raw_consistent": true,
+ "text_identical": true,
+ "block_status": {
+  "tagged": 13,
+  "fallback": 1
+ },
+ "valid": true,
+ "schema_errors": 0,
+ "errors_sample": [],
+ "scores": {
+  "persName": {
+   "gold": 0,
+   "pred": 7,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "placeName": {
+   "gold": 0,
+   "pred": 2,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "head": {
+   "gold": 3,
+   "pred": 3,
+   "exact": 3,
+   "overlap": 3,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "p": {
+   "gold": 0,
+   "pred": 1,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "l": {
+   "gold": 131,
+   "pred": 32,
+   "exact": 32,
+   "overlap": 32,
+   "exact_PRF": [
+    1.0,
+    0.244,
+    0.393
+   ],
+   "overlap_PRF": [
+    1.0,
+    0.244,
+    0.393
+   ]
+  },
+  "lg": {
+   "gold": 10,
+   "pred": 0,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "sp": {
+   "gold": 9,
+   "pred": 9,
+   "exact": 8,
+   "overlap": 8,
+   "exact_PRF": [
+    0.889,
+    0.889,
+    0.889
+   ],
+   "overlap_PRF": [
+    0.889,
+    0.889,
+    0.889
+   ]
+  },
+  "speaker": {
+   "gold": 9,
+   "pred": 9,
+   "exact": 8,
+   "overlap": 8,
+   "exact_PRF": [
+    0.889,
+    0.889,
+    0.889
+   ],
+   "overlap_PRF": [
+    0.889,
+    0.889,
+    0.889
+   ]
+  },
+  "stage": {
+   "gold": 11,
+   "pred": 8,
+   "exact": 7,
+   "overlap": 8,
+   "exact_PRF": [
+    0.875,
+    0.636,
+    0.737
+   ],
+   "overlap_PRF": [
+    1.0,
+    0.727,
+    0.842
+   ]
+  }
+ },
+ "micro_entities": {
+  "gold": 0,
+  "pred": 9,
+  "exact_PRF": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "overlap_PRF": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "micro_structure": {
+  "gold": 173,
+  "pred": 62,
+  "exact_PRF": [
+   0.935,
+   0.335,
+   0.494
+  ],
+  "overlap_PRF": [
+   0.952,
+   0.341,
+   0.502
+  ]
+ },
+ "who": {
+  "compared": 8,
+  "match": 8,
+  "acc": 1.0
+ },
+ "usage": {
+  "calls": 7,
+  "prompt_tokens": 29095,
+  "completion_tokens": 7712,
+  "cached_tokens": 10880,
+  "est_cost_usd_peak": 0.0148,
+  "provider": "deepseek"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "label": "en_r1",
+ "id": "en-eltec-tupper",
+ "chunks": 4,
+ "seconds": 5.3,
+ "status": {
+  "tagged": 4,
+  "repaired": 0,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 0,
+ "first_problems": [],
+ "well_formed": true,
+ "valid": false,
+ "errors": [
+  "Invalid attribute when for element date",
+  "Did not expect element p there"
+ ],
+ "text_identical": true,
+ "ent_f1": 0.0,
+ "str_f1": 0.923,
+ "usage": {
+  "prompt": 8566,
+  "completion": 2129,
+  "cached": 512,
+  "calls": 4
+ }
+}

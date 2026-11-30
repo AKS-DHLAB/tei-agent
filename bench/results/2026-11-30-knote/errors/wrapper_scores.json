@@ -1,0 +1,26 @@
+{
+ "ko_short_r1_dev": {
+  "entity_F1": 0.523,
+  "person_F1": 0.547
+ },
+ "ko_short_r2_dev": {
+  "entity_F1": 0.531,
+  "person_F1": 0.549
+ },
+ "ko_short_r1_Water": {
+  "entity_F1": 0.433,
+  "person_F1": 0.774
+ },
+ "ko_short_r2_Water": {
+  "entity_F1": 0.417,
+  "person_F1": 0.751
+ },
+ "ko_long_r1_Salt": {
+  "entity_F1": 0.501,
+  "person_F1": 0.647
+ },
+ "ko_long_r1_Sorrows": {
+  "entity_F1": 0.609,
+  "person_F1": 0.818
+ }
+}

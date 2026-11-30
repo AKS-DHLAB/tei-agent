@@ -1,0 +1,66 @@
+{
+ "agent_preset_r1_dev": {
+  "entity_F1": 0.62,
+  "person_F1": 0.671,
+  "rs_pred": 500,
+  "kept": 5,
+  "valid": 5,
+  "n": 5
+ },
+ "agent_preset_r1_Water": {
+  "entity_F1": 0.462,
+  "person_F1": 0.836,
+  "rs_pred": 74,
+  "kept": 1,
+  "valid": 1,
+  "n": 1
+ },
+ "agent_preset_r2_dev": {
+  "entity_F1": 0.646,
+  "person_F1": 0.742,
+  "rs_pred": 445,
+  "kept": 5,
+  "valid": 5,
+  "n": 5
+ },
+ "agent_preset_r2_Water": {
+  "entity_F1": 0.479,
+  "person_F1": 0.819,
+  "rs_pred": 69,
+  "kept": 1,
+  "valid": 0,
+  "n": 1
+ },
+ "agent_preset_noaccept_r1_dev": {
+  "entity_F1": 0.622,
+  "person_F1": 0.681,
+  "rs_pred": 353,
+  "kept": 5,
+  "valid": 5,
+  "n": 5
+ },
+ "agent_preset_noaccept_r1_Water": {
+  "entity_F1": 0.463,
+  "person_F1": 0.775,
+  "rs_pred": 59,
+  "kept": 1,
+  "valid": 1,
+  "n": 1
+ },
+ "agent_preset_noaccept_r2_dev": {
+  "entity_F1": 0.608,
+  "person_F1": 0.648,
+  "rs_pred": 423,
+  "kept": 5,
+  "valid": 5,
+  "n": 5
+ },
+ "agent_preset_noaccept_r2_Water": {
+  "entity_F1": 0.499,
+  "person_F1": 0.843,
+  "rs_pred": 61,
+  "kept": 1,
+  "valid": 1,
+  "n": 1
+ }
+}

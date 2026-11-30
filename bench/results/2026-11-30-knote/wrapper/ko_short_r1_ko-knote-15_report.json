@@ -1,0 +1,25 @@
+{
+ "label": "ko_short_r1",
+ "id": "ko-knote-15",
+ "chunks": 3,
+ "seconds": 16.6,
+ "status": {
+  "tagged": 3,
+  "repaired": 0,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 0,
+ "first_problems": [],
+ "well_formed": true,
+ "valid": true,
+ "errors": [],
+ "text_identical": true,
+ "ent_f1": 0.514,
+ "str_f1": 1.0,
+ "usage": {
+  "prompt": 14676,
+  "completion": 9053,
+  "cached": 9600,
+  "calls": 3
+ }
+}

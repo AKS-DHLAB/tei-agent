@@ -1,0 +1,59 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Chapter I: Place, Time, Circumstance</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unpublished encoding for demonstration purposes.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Source text supplied by the user.</p>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="tracy_general">
+            <persName>General Tracy</persName>
+            <persName>John George Julian Tracy</persName>
+            <persName>Mr. Tracy</persName>
+            <persName>the captain</persName>
+            <persName>the lieutenant</persName>
+            <persName>the hero of Puttymuddyfudgepoor</persName>
+          </person>
+          <person xml:id="tracy_jane">
+            <persName>Mrs. Tracy</persName>
+            <persName>Jane</persName>
+            <persName>Jane Tracy</persName>
+          </person>
+          <person xml:id="green_mrs">
+            <persName>Mrs. Green</persName>
+          </person>
+          <person xml:id="victoria">
+            <persName>Victoria</persName>
+          </person>
+        </listPerson>
+      </particDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="chapter">
+        <head>CHAPTER I.</head>
+        <p>PLACE: TIME: CIRCUMSTANCE.</p>
+        <p><placeName>Burleigh-Singleton</placeName> is a pleasant little watering-place on the southern coast of <placeName>England</placeName>, entirely suitable for those who have small incomes and good consciences. The latter, to residents especially, are at least as indispensable as the former: seeing that, however just the reputation of their growing little town for superior cheapness in matters of meat and drink, its character in things regarding men and manners is quite as undeniable for pre-eminent dulness.</p>
+        <p>Not but that it has its varieties of scene, and more or less of circumstances too: there are, on one flank, the breezy <placeName>Heights</placeName>, with flag-staff and panorama; on the other, broad and level water-meadows, skirted by the dark-flowing <placeName>Mullet</placeName>, running to the sea between its tortuous banks: for neighbourhood, <placeName>Pacton Park</placeName> is one great attraction—the pretty market-town of <placeName>Eyemouth</placeName> another—the everlasting, never-tiring sea a third; and, at high-summer, when the <placeName>Devonshire</placeName> lanes are not knee-deep in mire, the nevertheless immeasurably filthy, though picturesque, mud-built village of <placeName>Oxton</placeName>.</p>
+        <p>Then again (and really as I enumerate these multitudinous advantages, I begin to relent for having called it dull), you may pick up curious agate pebbles on the beach, as well as corallines and scarce sea-weeds, good for gumming on front-parlour windows; you may fish for whitings in the bay, and occasionally catch them; you may wade in huge caoutchouc boots among the muddy shallows of the <placeName>Mullet</placeName>, and shoot at cormorants and curlews; you may walk to satiety between high-banked and rather dirty cross-roads; and, if you will scramble up the hedge-row, may get now and then peeps of undulated country landscape.</p>
+        <p>Moreover, you have free liberty to drop in any where to <foreign xml:lang="hi">"tiffin"</foreign>—<placeName>Burleigh</placeName> being very Indianized, and a guest always welcome; indeed, so Indianized is it, so populous in jaundiced cheek and ailing livers, that you may openly assert, without fear of being misunderstood (if you wish to vary your common phrase of loyalty), that <persName ref="#victoria">Victoria</persName> sits upon the <foreign xml:lang="fa">"musnud"</foreign> of <placeName>Great Britain</placeName>; you may order curry in the smallest pot-house, and still be sure to get the rice well-cooked; you may call your house-maid <foreign xml:lang="hi">"ayah,"</foreign> without risk of warning for impertinence; you may vent your wrath against indolent waiters in eloquence of <foreign xml:lang="hi">"jaa, soostee;"</foreign> and, finally, you may go to the library, and besides the advantage of the day-before-yesterday's <orgName>Times</orgName>, you may behold in bilious presence an affable, but authoritative, old gentleman, who introduces himself, <said who="#tracy_general">"Sir, you see in me the hero of Puttymuddyfudgepoor."</said></p>
+        <p>You may even now see such an one, I say, and hear him too, if you will but go to <placeName>Burleigh</placeName>; seeing he has by this time over-lived the year or so whereof our tale discourses. He has, by dint of service, attained to the dignity of <rs type="person" ref="#tracy_general">General</rs> <foreign xml:lang="en">H.E.I.C.S.</foreign>, and—which he was still longer coming to—the wisdom of being a communicative creature; though possibly, by a natural rëaction, at present he carries anti-secresy a little too far, and verges on the gossiping extreme. But, at the time to which we must look back to commence this right-instructive story, <persName ref="#tracy_general">General Tracy</persName> was still drinking <foreign xml:lang="en">"Hodgson's Pale"</foreign> in <placeName>India</placeName>, was so taciturn as to be considered almost dumb, and had not yet lifted up his yellow visage upon <placeName>Albion</placeName>'s white cliffs, nor taken up head-quarters in his final rest of <placeName>Burleigh-Singleton</placeName>.</p>
+        <p>Nevertheless, with reference to quartering at <placeName>Burleigh</placeName>, a certain long-neglected wife of his, <persName ref="#tracy_jane">Mrs. Tracy</persName>, had; and that for the period of at least the twenty-one years preceding: how and wherefore I proceed to tell.</p>
+        <p>A common case and common fate was that of <persName ref="#tracy_jane">Mrs. Tracy</persName>. She had married, both early and hastily, a gallant lieutenant, <persName ref="#tracy_general">John George Julian Tracy</persName>, to wit, the military germ of our future general; their courtship and acquaintance previous to matrimony extended over the not inconsiderable space of three whole weeks—commencing with a country ball; and after marriage, honey-moon inclusive, they lived the life of cooing doves for three whole months.</p>
+        <p>And now came the furlough's end: <persName ref="#tracy_general">Mr. Tracy</persName>, in his then habitual reserve (a quiet man was he), had concealed its existence altogether: and, for aught <persName ref="#tracy_jane">Jane</persName> knew, the hearty invalid was to remain at home for ever: but months soon slip away; and so it came to pass, that on a certain next <date when="--09-01">Wednesday</date> he must be on his way back to the <placeName>Presidency of Madras</placeName>, and—if she will not follow him—he must leave her.</p>
+        <p>However, there was a certain old relative, one <persName ref="#green_mrs">Mrs. Green</persName>, a childless widow—rich, capricious, and infirm—whom <persName ref="#tracy_jane">Jane Tracy</persName> did not wish to lose sight of: her money was well worth both watching and waiting for; and <rs type="person" ref="#tracy_general">the captain</rs>, whom a lucky chance had now lifted out of the lieutenancy, was easily persuaded to forego the pleasure of his wife's company till the somewhat indefinite period of her old aunt's death.</p>
+        <p>How far sundry discoveries made in the unknown regions of each other's temper reconciled him to this retrograding bachelorship, and her to her widowhood-bewitched, I will not undertake to say: but I will hazard the remark, anti-poor-law though it seemeth, that the separation of man and wife, however convenient, lucrative, or even mutually pleasant, is a dereliction of duty, which always deserves, and generally meets, its proper and discriminative punishment. Had the young wife faithfully performed her Maker's bidding, and left all other ties unstrung to cleave unto her lord; had she considered a husband's true affections before all other wealth, and resolved to share his dangers, to solace his cares, to be his blessing through life, and his partner even unto death, rather than selfishly to seek her own comfort, and consult her own interest—the tale of crime and sadness, which it is my lot to tell, would never have had truth for its foundation.</p>
+        <p>Ill-matched for happiness though they were, however well-matched as to mutual merit, the common man of pleasure and the frivolous woman of fashion, still the wisest way to fuse their minds to union, the likeliest receipt for moral good and social comfort, would have been this course of foreign scenes, of new faces, sprinkled with a seasoning of adventure, hardship, danger, in a distant land. Gradually would they have learned to bear and forbear; the petty quarrel would have been forgotten in the frequent kindness; the rougher edges of temper and opinion would insensibly have smoothed away; new circumstances would have brought out better feelings under happier skies; old acquaintances, false friends forgotten, would have neutralized old feuds: and, by long-living together, though it were perhaps amid various worries and many cares, they might still have come to a good old age with more than average happiness, and more than the common run of love. Patience in dutiful enduring brings a sure reward: and marriage, however irksome a constraint to the foolish and the gay, is still so wise an ordinance, that the most ill-assorted couple imaginable will unconsciously grow happy, if they only remain true to one another, and will learn the wisdom always to hope and often to forgive.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

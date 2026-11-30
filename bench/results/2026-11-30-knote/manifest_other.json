@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "en-eltec-tupper",
+   "lang": "en",
+   "genre": "prose_fiction",
+   "repo": "COST-ELTeC/ELTeC-eng",
+   "commit": "3db3b6738a836f0e1b276b6c9703e42f4297f978",
+   "path": "level1/ENG18411_Tupper.xml",
+   "licence": "Text PD; markup CC BY 4.0",
+   "max_chars": 6000,
+   "note": "level 1: structure only (no entity annotation)"
+  },
+  {
+   "id": "de-drama-kleist",
+   "lang": "de",
+   "genre": "drama",
+   "repo": "dracor-org/gerdracor",
+   "commit": "7a7a3147b57aed70393facd12cacd69d05f58091",
+   "path": "tei/kleist-amphitryon.xml",
+   "licence": "CC0",
+   "max_chars": 6000
+  }
+ ]
+}

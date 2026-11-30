@@ -1,0 +1,303 @@
+{
+ "id": "ko-knote-13",
+ "seconds": 26.7,
+ "usage": {
+  "completion_tokens": 6202,
+  "prompt_tokens": 6741,
+  "total_tokens": 12943,
+  "completion_tokens_details": null,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cache_write_tokens": null,
+   "cached_tokens": 6528,
+   "image_tokens": null,
+   "text_tokens": null
+  },
+  "prompt_cache_hit_tokens": 6528,
+  "prompt_cache_miss_tokens": 213
+ },
+ "finish": "stop",
+ "well_formed": true,
+ "valid": false,
+ "schema_errors": 2,
+ "errors_sample": [
+  "Invalid attribute quantity for element measure",
+  "Invalid attribute quantity for element measure"
+ ],
+ "text_identical": true,
+ "chars_gold": 3290,
+ "chars_pred": 3290,
+ "char_ops": 0,
+ "scores": {
+  "persName": {
+   "gold": 28,
+   "pred": 10,
+   "exact": 9,
+   "overlap": 9,
+   "exact_PRF": [
+    0.9,
+    0.321,
+    0.474
+   ],
+   "overlap_PRF": [
+    0.9,
+    0.321,
+    0.474
+   ]
+  },
+  "placeName": {
+   "gold": 11,
+   "pred": 9,
+   "exact": 9,
+   "overlap": 9,
+   "exact_PRF": [
+    1.0,
+    0.818,
+    0.9
+   ],
+   "overlap_PRF": [
+    1.0,
+    0.818,
+    0.9
+   ]
+  },
+  "orgName": {
+   "gold": 1,
+   "pred": 1,
+   "exact": 1,
+   "overlap": 1,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "rs": {
+   "gold": 123,
+   "pred": 94,
+   "exact": 65,
+   "overlap": 73,
+   "exact_PRF": [
+    0.691,
+    0.528,
+    0.599
+   ],
+   "overlap_PRF": [
+    0.777,
+    0.593,
+    0.673
+   ]
+  },
+  "said": {
+   "gold": 24,
+   "pred": 24,
+   "exact": 24,
+   "overlap": 24,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "q": {
+   "gold": 1,
+   "pred": 0,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "date": {
+   "gold": 16,
+   "pred": 26,
+   "exact": 6,
+   "overlap": 14,
+   "exact_PRF": [
+    0.231,
+    0.375,
+    0.286
+   ],
+   "overlap_PRF": [
+    0.538,
+    0.875,
+    0.667
+   ]
+  },
+  "time": {
+   "gold": 8,
+   "pred": 21,
+   "exact": 2,
+   "overlap": 5,
+   "exact_PRF": [
+    0.095,
+    0.25,
+    0.138
+   ],
+   "overlap_PRF": [
+    0.238,
+    0.625,
+    0.345
+   ]
+  },
+  "measure": {
+   "gold": 0,
+   "pred": 10,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "foreign": {
+   "gold": 1,
+   "pred": 1,
+   "exact": 1,
+   "overlap": 1,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "head": {
+   "gold": 7,
+   "pred": 0,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "p": {
+   "gold": 54,
+   "pred": 64,
+   "exact": 54,
+   "overlap": 54,
+   "exact_PRF": [
+    0.844,
+    1.0,
+    0.915
+   ],
+   "overlap_PRF": [
+    0.844,
+    1.0,
+    0.915
+   ]
+  },
+  "closer": {
+   "gold": 1,
+   "pred": 0,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "salute": {
+   "gold": 1,
+   "pred": 0,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "dateline": {
+   "gold": 1,
+   "pred": 0,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "signed": {
+   "gold": 1,
+   "pred": 0,
+   "exact": 0,
+   "overlap": 0,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "micro_entities": {
+  "gold": 213,
+  "pred": 196,
+  "exact_PRF": [
+   0.597,
+   0.549,
+   0.572
+  ],
+  "overlap_PRF": [
+   0.694,
+   0.638,
+   0.665
+  ]
+ }
+}

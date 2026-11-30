@@ -1,0 +1,224 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Amphitryon – Erster Akt</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Unbekannt.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Vorlage: Textabdruck, Erster Akt.</p>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="sosias">
+            <persName>Sosias</persName>
+          </person>
+          <person xml:id="amphitryon">
+            <persName>Amphitryon</persName>
+          </person>
+          <person xml:id="alkmene">
+            <persName>Alkmene</persName>
+          </person>
+          <person xml:id="merkur">
+            <persName>Merkur</persName>
+          </person>
+          <person xml:id="zeus">
+            <persName>Zeus</persName>
+          </person>
+          <person xml:id="labdakus">
+            <persName>Labdakus</persName>
+          </person>
+          <person xml:id="phoebus">
+            <persName>Phöbus</persName>
+          </person>
+        </listPerson>
+      </particDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="act">
+        <head>Erster Akt</head>
+        <stage>Es ist Nacht.</stage>
+        <div type="scene">
+          <head>Erste Szene</head>
+          <sp who="#sosias">
+            <speaker>Sosias</speaker>
+            <stage>tritt mit einer Laterne auf.</stage>
+            <l>Heda! Wer schleicht da? Holla! – Wenn der Tag</l>
+            <l>Anbräche, wär mir's lieb; die Nacht ist – Was?</l>
+            <l>Gut Freund, ihr Herrn! Wir gehen eine Straße –</l>
+            <l>Ihr habt den ehrlichsten Geselln getroffen,</l>
+            <l>Bei meiner Treu, auf den die Sonne scheint –</l>
+            <l>Vielmehr der Mond jetzt, wollt ich sagen –</l>
+            <l>Spitzbuben sind's entweder, feige Schufte,</l>
+            <l>Die nicht das Herz, mich anzugreifen, haben:</l>
+            <l>Oder der Wind hat durch das Laub gerasselt.</l>
+            <l>Jedweder Schall hier heult in dem Gebirge. –</l>
+            <l>Vorsichtig! Langsam! – Aber wenn ich jetzt</l>
+            <l>Nicht bald mit meinem Hut an Theben stoße</l>
+            <l>So will ich in den finstern Orkus fahren.</l>
+            <l>Ei, hol's der Henker! ob ich mutig bin,</l>
+            <l>Ein Mann von Herz; das hätte mein Gebieter</l>
+            <l>Auf anderm Wege auch erproben können.</l>
+            <l>Ruhm krönt ihn, spricht die ganze Welt, und Ehre,</l>
+            <l>Doch in der Mitternacht mich fortzuschicken,</l>
+            <l>Ist nicht viel besser, als ein schlechter Streich.</l>
+            <l>Ein wenig Rücksicht wär, und Nächstenliebe,</l>
+            <l>So lieb mir, als der Keil von Tugenden,</l>
+            <l>Mit welchem er des Feindes Reihen sprengt.</l>
+            <l>Sosias, sprach er, rüste dich mein Diener,</l>
+            <l>Du sollst in Theben meinen Sieg verkünden</l>
+            <l>Und meine zärtliche Gebieterin</l>
+            <l>Von meiner nahen Ankunft unterrichten.</l>
+            <l>Doch hätte das nicht Zeit gehabt bis morgen,</l>
+            <l>Will ich ein Pferd sein, ein gesatteltes!</l>
+            <l>Doch sieh! Da zeigt sich, denk ich, unser Haus!</l>
+            <l>Triumph, du bist nunmehr am Ziel, Sosias,</l>
+            <l>Und allen Feinden soll vergeben sein.</l>
+            <l>Jetzt, Freund, mußt du an deinen Auftrag denken;</l>
+            <l>Man wird dich feierlich zur Fürstin führen,</l>
+            <l>Alkmen', und den Bericht bist du ihr dann,</l>
+            <l>Vollständig und mit Rednerkunst gesetzt</l>
+            <l>Des Treffens schuldig, das Amphitryon</l>
+            <l>Siegreich fürs Vaterland geschlagen hat.</l>
+            <l>– Doch wie zum Teufel mach ich das, da ich</l>
+            <l>Dabei nicht war? Verwünscht. Ich wollt: ich hätte</l>
+            <l>Zuweilen aus dem Zelt geguckt,</l>
+            <l>Als beide Heer im Handgemenge waren.</l>
+            <l>Ei was! Vom Hauen sprech ich dreist und Schießen,</l>
+            <l>Und werde schlechter nicht bestehn, als andre,</l>
+            <l>Die auch den Pfeil noch pfeifen nicht gehört. –</l>
+            <l>Doch wär es gut, wenn du die Rolle übtest?</l>
+            <l>Gut! Gut bemerkt, Sosias! Prüfe dich.</l>
+            <l>Hier soll der Audienzsaal sein, und diese</l>
+            <l>Latern Alkmene, die mich auf dem Thron erwartet.</l>
+            <stage>Er setzt die Laterne auf den Boden.</stage>
+            <l>Durchlauchtigste! mich schickt Amphitryon,</l>
+            <l>Mein hoher Herr und Euer edler Gatte,</l>
+            <l>Von seinem Siege über die Athener</l>
+            <l>Die frohe Zeitung Euch zu überbringen.</l>
+            <l>– Ein guter Anfang! – »Ach, wahrhaftig, liebster</l>
+            <l>Sosias, meine Freude mäßg' ich nicht,</l>
+            <l>Da ich dich wiedersehe.« – Diese Güte,</l>
+            <l>Vortreffliche, beschämt mich, wenn sie stolz gleich</l>
+            <l>Gewiß jedweden andern machen würde.</l>
+            <l>– Sieh! das ist auch nicht übel! – »Und dem teuren</l>
+            <l>Geliebten meiner Seel Amphitryon,</l>
+            <l>Wie geht's ihm?« – Gnäd'ge Frau, das faß ich kurz:</l>
+            <l>Wie einem Mann von Herzen auf dem Feld des Ruhms.</l>
+            <l>– Ein Blitzkerl! Seht die Suade! – »Wann denn kommt er?«</l>
+            <l>Gewiß nicht später, als sein Amt verstattet,</l>
+            <l>Wenngleich vielleicht so früh nicht, als er wünscht.</l>
+            <l>– Potz, alle Welt! – »Und hat er sonst dir nichts</l>
+            <l>Für mich gesagt, Sosias?« – Er sagt wenig,</l>
+            <l>Tut viel, und es erbebt die Welt vor seinem Namen.</l>
+            <l>– Daß mich die Pest! Wo kömmt der Witz mir her?</l>
+            <l>»Sie weichen also, sagst du, die Athener?«</l>
+            <l>– Sie weichen, tot ist Labdakus, ihr Führer,</l>
+            <l>Erstürmt Pharissa, und wo Berge sind,</l>
+            <l>Da hallen sie von unserm Siegsgeschrei. –</l>
+            <l>»O teuerster Sosias! Sieh, das mußt du</l>
+            <l>Umständlich mir, auf jeden Zug, erzählen.«</l>
+            <l>– Ich bin zu Euern Diensten, gnäd'ge Frau.</l>
+            <l>Denn in der Tat kann ich von diesem Siege</l>
+            <l>Vollständ'ge Auskunft, schmeichl ich mir, erteilen:</l>
+            <l>Stellt Euch, wenn Ihr die Güte haben wollt,</l>
+            <l>Auf dieser Seite hier –</l>
+            <stage>Er bezeichnet die Örter auf seiner Hand –.</stage>
+            <l>Pharissa vor</l>
+            <l>– Was eine Stadt ist, wie Ihr wissen werdet,</l>
+            <l>So groß im Umfang, <foreign xml:lang="la">praeter propter</foreign>,</l>
+            <l>Um nicht zu übertreiben, wenn nicht größer,</l>
+            <l>Als Theben. Hier geht der Fluß. Die Unsrigen</l>
+            <l>In Schlachtordnung auf einem Hügel hier;</l>
+            <l>Und dort im Tale haufenweis der Feind.</l>
+            <l>Nachdem er ein Gelübd zum Himmel jetzt gesendet,</l>
+            <l>Daß Euch der Wolkenkreis erzitterte,</l>
+            <l>Stürzt, die Befehle treffend rings gegeben,</l>
+            <l>Er gleich den Strömen brausend auf uns ein.</l>
+            <l>Wir aber, minder tapfer nicht, wir zeigten</l>
+            <l>Den Rückweg ihm, – und Ihr sollt gleich sehn, wie?</l>
+            <l>Zuerst begegnet' er dem Vortrab hier;</l>
+            <l>Der wich. Dann stieß er auf die Bogenschützen dort;</l>
+            <l>Die zogen sich zurück. Jetzt dreist gemacht, rückt er</l>
+            <l>Den Schleudrern auf den Leib; die räumten ihm das Feld</l>
+            <l>Und als verwegen jetzt dem Hauptkorps er sich nahte,</l>
+            <l>Stürzt dies – halt! Mit dem Hauptkorps ist's nicht richtig.</l>
+            <l>Ich höre ein Geräusch dort, wie mir deucht.</l>
+          </sp>
+        </div>
+        <div type="scene">
+          <head>Zweite Szene</head>
+          <stage>Merkur tritt in der Gestalt des Sosias aus Amphitryons Haus. Sosias.</stage>
+          <sp who="#merkur">
+            <speaker>Merkur</speaker>
+            <stage>für sich.</stage>
+            <l>Wenn ich den ungerufnen Schlingel dort</l>
+            <l>Beizeiten nicht von diesem Haus entferne,</l>
+            <l>So steht, beim Styx, das Glück mir auf dem Spiel,</l>
+            <l>Das in Alkmenens Armen zu genießen,</l>
+            <l>Heut in der Truggestalt Amphitryons</l>
+            <l>Zeus der Olympische, zur Erde stieg.</l>
+          </sp>
+          <sp who="#sosias">
+            <speaker>Sosias</speaker>
+            <stage>ohne den Merkur zu sehn.</stage>
+            <l>Es ist zwar nichts und meine Furcht verschwindet,</l>
+            <l>Doch um den Abenteuern auszuweichen,</l>
+            <l>Will ich mich vollends jetzt zu Hause machen,</l>
+            <l>Und meines Auftrags mich entledigen.</l>
+          </sp>
+          <sp who="#merkur">
+            <speaker>Merkur</speaker>
+            <stage>für sich.</stage>
+            <l>Du überwindest den Merkur, Freund, oder</l>
+            <l>Dich werd ich davon abzuhalten wissen.</l>
+          </sp>
+          <sp who="#sosias">
+            <speaker>Sosias.</speaker>
+            <l>Doch diese Nacht ist von endloser Länge.</l>
+            <l>Wenn ich fünf Stunden unterwegs nicht bin,</l>
+            <l>Fünf Stunden nach der Sonnenuhr von Theben,</l>
+            <l>Will ich stückweise sie vom Turme schießen.</l>
+            <l>Entweder hat in Trunkenheit des Siegs</l>
+            <l>Mein Herr den Abend für den Morgen angesehn,</l>
+            <l>Oder der lockre Phöbus schlummert noch,</l>
+            <l>Weil er zu tief ins Fläschchen gestern guckte.</l>
+          </sp>
+          <sp who="#merkur">
+            <speaker>Merkur.</speaker>
+            <l>Mit welcher Unehrbietigkeit der Schuft</l>
+            <l>Dort von den Göttern spricht. Geduld ein wenig;</l>
+            <l>Hier dieser Arm bald wird Respekt ihm lehren.</l>
+          </sp>
+          <sp who="#sosias">
+            <speaker>Sosias</speaker>
+            <stage>erblickt den Merkur.</stage>
+            <l>Ach bei den Göttern der Nacht! Ich bin verloren.</l>
+            <l>Da schleicht ein Strauchdieb um das Haus, den ich</l>
+            <l>Früh oder spät am Galgen sehen werde.</l>
+            <l>– Dreist muß ich tun, und keck und zuversichtlich.</l>
+            <stage>Er pfeift.</stage>
+          </sp>
+          <sp who="#merkur">
+            <speaker>Merkur</speaker>
+            <stage>laut.</stage>
+            <l>Wer denn ist jener Tölpel dort, der sich</l>
+            <l>Die Freiheit nimmt, als wär er hier zu Hause,</l>
+            <l>Mit Pfeifen mir die Ohren vollzuleiern?</l>
+            <l>Soll hier mein Stock vielleicht ihm dazu tanzen?</l>
+          </sp>
+          <sp who="#sosias">
+            <speaker>Sosias.</speaker>
+            <l>– Ein Freund nicht scheint er der Musik zu sein.</l>
+          </sp>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

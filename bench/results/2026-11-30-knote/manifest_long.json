@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "id": "ko-knote-24",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "long, held-out"
+  },
+  {
+   "id": "ko-knote-08",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "long, held-out"
+  }
+ ]
+}

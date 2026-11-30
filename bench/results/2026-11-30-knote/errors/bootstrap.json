@@ -1,0 +1,90 @@
+{
+ "Water_entity": {
+  "diff": 0.037,
+  "ci95": [
+   -0.051,
+   0.127
+  ],
+  "share_le_0": 0.211,
+  "paragraphs": 105,
+  "F1_agent": 0.47,
+  "F1_baseline": 0.434
+ },
+ "Water_person_merged": {
+  "diff": 0.02,
+  "ci95": [
+   -0.056,
+   0.097
+  ],
+  "share_le_0": 0.294,
+  "paragraphs": 105,
+  "F1_agent": 0.701,
+  "F1_baseline": 0.681
+ },
+ "development_entity": {
+  "diff": 0.074,
+  "ci95": [
+   0.044,
+   0.106
+  ],
+  "share_le_0": 0.0,
+  "paragraphs": 435,
+  "F1_agent": 0.633,
+  "F1_baseline": 0.558
+ },
+ "development_person_merged": {
+  "diff": 0.085,
+  "ci95": [
+   0.058,
+   0.114
+  ],
+  "share_le_0": 0.0,
+  "paragraphs": 435,
+  "F1_agent": 0.713,
+  "F1_baseline": 0.627
+ },
+ "Salt_entity": {
+  "diff": 0.081,
+  "ci95": [
+   0.05,
+   0.109
+  ],
+  "share_le_0": 0.0,
+  "paragraphs": 340,
+  "F1_agent": 0.611,
+  "F1_baseline": 0.53
+ },
+ "Salt_person_merged": {
+  "diff": 0.09,
+  "ci95": [
+   0.062,
+   0.116
+  ],
+  "share_le_0": 0.0,
+  "paragraphs": 340,
+  "F1_agent": 0.68,
+  "F1_baseline": 0.59
+ },
+ "Sorrows_entity": {
+  "diff": 0.02,
+  "ci95": [
+   0.0,
+   0.042
+  ],
+  "share_le_0": 0.024,
+  "paragraphs": 733,
+  "F1_agent": 0.8,
+  "F1_baseline": 0.78
+ },
+ "Sorrows_person_merged": {
+  "diff": 0.045,
+  "ci95": [
+   0.029,
+   0.061
+  ],
+  "share_le_0": 0.0,
+  "paragraphs": 733,
+  "F1_agent": 0.855,
+  "F1_baseline": 0.81
+ }
+}

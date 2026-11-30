@@ -1,0 +1,130 @@
+{
+ "baseline_r1_dev_separate": {
+  "entity_F1": 0.58,
+  "person_F1": 0.451
+ },
+ "baseline_r1_dev_merged": {
+  "entity_F1": 0.621,
+  "person_F1": 0.525
+ },
+ "baseline_r1_ko-knote-22_separate": {
+  "entity_F1": 0.436,
+  "person_F1": 0.295
+ },
+ "baseline_r1_ko-knote-22_merged": {
+  "entity_F1": 0.686,
+  "person_F1": 0.737
+ },
+ "baseline_r2_dev_separate": {
+  "entity_F1": 0.537,
+  "person_F1": 0.39
+ },
+ "baseline_r2_dev_merged": {
+  "entity_F1": 0.633,
+  "person_F1": 0.559
+ },
+ "baseline_r2_ko-knote-22_separate": {
+  "entity_F1": 0.431,
+  "person_F1": 0.294
+ },
+ "baseline_r2_ko-knote-22_merged": {
+  "entity_F1": 0.677,
+  "person_F1": 0.734
+ },
+ "agent_neutral_r1_dev_separate": {
+  "entity_F1": 0.617,
+  "person_F1": 0.556
+ },
+ "agent_neutral_r1_dev_merged": {
+  "entity_F1": 0.667,
+  "person_F1": 0.64
+ },
+ "agent_neutral_r1_ko-knote-22_separate": {
+  "entity_F1": 0.435,
+  "person_F1": 0.345
+ },
+ "agent_neutral_r1_ko-knote-22_merged": {
+  "entity_F1": 0.712,
+  "person_F1": 0.814
+ },
+ "agent_neutral_r2_dev_separate": {
+  "entity_F1": 0.648,
+  "person_F1": 0.602
+ },
+ "agent_neutral_r2_dev_merged": {
+  "entity_F1": 0.704,
+  "person_F1": 0.698
+ },
+ "agent_neutral_r2_ko-knote-22_separate": {
+  "entity_F1": 0.441,
+  "person_F1": 0.417
+ },
+ "agent_neutral_r2_ko-knote-22_merged": {
+  "entity_F1": 0.682,
+  "person_F1": 0.817
+ },
+ "agent_preset_r1_dev_separate": {
+  "entity_F1": 0.62,
+  "person_F1": 0.54
+ },
+ "agent_preset_r1_dev_merged": {
+  "entity_F1": 0.698,
+  "person_F1": 0.671
+ },
+ "agent_preset_r1_ko-knote-22_separate": {
+  "entity_F1": 0.462,
+  "person_F1": 0.4
+ },
+ "agent_preset_r1_ko-knote-22_merged": {
+  "entity_F1": 0.713,
+  "person_F1": 0.836
+ },
+ "agent_preset_r2_dev_separate": {
+  "entity_F1": 0.646,
+  "person_F1": 0.6
+ },
+ "agent_preset_r2_dev_merged": {
+  "entity_F1": 0.727,
+  "person_F1": 0.742
+ },
+ "agent_preset_r2_ko-knote-22_separate": {
+  "entity_F1": 0.479,
+  "person_F1": 0.449
+ },
+ "agent_preset_r2_ko-knote-22_merged": {
+  "entity_F1": 0.69,
+  "person_F1": 0.819
+ },
+ "baseline_r1_ko-knote-24_separate": {
+  "entity_F1": 0.53,
+  "person_F1": 0.508
+ },
+ "baseline_r1_ko-knote-24_merged": {
+  "entity_F1": 0.59,
+  "person_F1": 0.588
+ },
+ "baseline_r1_ko-knote-08_separate": {
+  "entity_F1": 0.78,
+  "person_F1": 0.84
+ },
+ "baseline_r1_ko-knote-08_merged": {
+  "entity_F1": 0.81,
+  "person_F1": 0.883
+ },
+ "agent_preset_r1_ko-knote-24_separate": {
+  "entity_F1": 0.611,
+  "person_F1": 0.629
+ },
+ "agent_preset_r1_ko-knote-24_merged": {
+  "entity_F1": 0.68,
+  "person_F1": 0.721
+ },
+ "agent_preset_r1_ko-knote-08_separate": {
+  "entity_F1": 0.8,
+  "person_F1": 0.82
+ },
+ "agent_preset_r1_ko-knote-08_merged": {
+  "entity_F1": 0.855,
+  "person_F1": 0.9
+ }
+}

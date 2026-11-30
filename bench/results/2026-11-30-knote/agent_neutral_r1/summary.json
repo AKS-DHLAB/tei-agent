@@ -1,0 +1,1600 @@
+[
+ {
+  "id": "ko-knote-03",
+  "tei_agent_version": "0.1.4",
+  "model": "deepseek-flash",
+  "lang": "ko",
+  "genre": "prose_fiction",
+  "presets": [],
+  "accepted": [
+   "rs",
+   "measure",
+   "time"
+  ],
+  "hints": false,
+  "chars": 7486,
+  "gold_blocks": 58,
+  "seconds": 65.0,
+  "detected": {
+   "genre": "prose_fiction",
+   "langs": [
+    "ko",
+    "ko-Hani"
+   ]
+  },
+  "gold_raw_consistent": true,
+  "text_identical": true,
+  "block_status": {
+   "tagged": 58
+  },
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "scores": {
+   "persName": {
+    "gold": 60,
+    "pred": 24,
+    "exact": 21,
+    "overlap": 21,
+    "exact_PRF": [
+     0.875,
+     0.35,
+     0.5
+    ],
+    "overlap_PRF": [
+     0.875,
+     0.35,
+     0.5
+    ]
+   },
+   "placeName": {
+    "gold": 7,
+    "pred": 11,
+    "exact": 1,
+    "overlap": 4,
+    "exact_PRF": [
+     0.091,
+     0.143,
+     0.111
+    ],
+    "overlap_PRF": [
+     0.364,
+     0.571,
+     0.444
+    ]
+   },
+   "rs": {
+    "gold": 86,
+    "pred": 102,
+    "exact": 41,
+    "overlap": 50,
+    "exact_PRF": [
+     0.402,
+     0.477,
+     0.436
+    ],
+    "overlap_PRF": [
+     0.49,
+     0.581,
+     0.532
+    ]
+   },
+   "said": {
+    "gold": 39,
+    "pred": 30,
+    "exact": 30,
+    "overlap": 30,
+    "exact_PRF": [
+     1.0,
+     0.769,
+     0.87
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.769,
+     0.87
+    ]
+   },
+   "date": {
+    "gold": 7,
+    "pred": 3,
+    "exact": 2,
+    "overlap": 3,
+    "exact_PRF": [
+     0.667,
+     0.286,
+     0.4
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.429,
+     0.6
+    ]
+   },
+   "time": {
+    "gold": 4,
+    "pred": 3,
+    "exact": 3,
+    "overlap": 3,
+    "exact_PRF": [
+     1.0,
+     0.75,
+     0.857
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.75,
+     0.857
+    ]
+   },
+   "measure": {
+    "gold": 7,
+    "pred": 15,
+    "exact": 3,
+    "overlap": 3,
+    "exact_PRF": [
+     0.2,
+     0.429,
+     0.273
+    ],
+    "overlap_PRF": [
+     0.2,
+     0.429,
+     0.273
+    ]
+   },
+   "num": {
+    "gold": 0,
+    "pred": 8,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "foreign": {
+    "gold": 51,
+    "pred": 52,
+    "exact": 51,
+    "overlap": 51,
+    "exact_PRF": [
+     0.981,
+     1.0,
+     0.99
+    ],
+    "overlap_PRF": [
+     0.981,
+     1.0,
+     0.99
+    ]
+   },
+   "p": {
+    "gold": 58,
+    "pred": 58,
+    "exact": 58,
+    "overlap": 58,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 261,
+   "pred": 248,
+   "exact_PRF": [
+    0.613,
+    0.582,
+    0.597
+   ],
+   "overlap_PRF": [
+    0.665,
+    0.632,
+    0.648
+   ]
+  },
+  "micro_structure": {
+   "gold": 58,
+   "pred": 58,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "who": {
+   "compared": 30,
+   "match": 29,
+   "acc": 0.967
+  },
+  "usage": {
+   "calls": 15,
+   "prompt_tokens": 132242,
+   "completion_tokens": 26503,
+   "cached_tokens": 57472,
+   "est_cost_usd_peak": 0.0546,
+   "provider": "deepseek"
+  }
+ },
+ {
+  "id": "ko-knote-15",
+  "tei_agent_version": "0.1.4",
+  "model": "deepseek-flash",
+  "lang": "ko",
+  "genre": "prose_fiction",
+  "presets": [],
+  "accepted": [
+   "rs",
+   "measure",
+   "time"
+  ],
+  "hints": false,
+  "chars": 6344,
+  "gold_blocks": 122,
+  "seconds": 73.3,
+  "detected": {
+   "genre": "prose_fiction",
+   "langs": [
+    "ko"
+   ]
+  },
+  "gold_raw_consistent": true,
+  "text_identical": true,
+  "block_status": {
+   "repaired": 15,
+   "tagged": 107
+  },
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "scores": {
+   "persName": {
+    "gold": 110,
+    "pred": 87,
+    "exact": 75,
+    "overlap": 80,
+    "exact_PRF": [
+     0.862,
+     0.682,
+     0.761
+    ],
+    "overlap_PRF": [
+     0.92,
+     0.727,
+     0.812
+    ]
+   },
+   "placeName": {
+    "gold": 35,
+    "pred": 30,
+    "exact": 8,
+    "overlap": 19,
+    "exact_PRF": [
+     0.267,
+     0.229,
+     0.246
+    ],
+    "overlap_PRF": [
+     0.633,
+     0.543,
+     0.585
+    ]
+   },
+   "orgName": {
+    "gold": 0,
+    "pred": 4,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rs": {
+    "gold": 147,
+    "pred": 95,
+    "exact": 72,
+    "overlap": 79,
+    "exact_PRF": [
+     0.758,
+     0.49,
+     0.595
+    ],
+    "overlap_PRF": [
+     0.832,
+     0.537,
+     0.653
+    ]
+   },
+   "said": {
+    "gold": 53,
+    "pred": 51,
+    "exact": 51,
+    "overlap": 51,
+    "exact_PRF": [
+     1.0,
+     0.962,
+     0.981
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.962,
+     0.981
+    ]
+   },
+   "date": {
+    "gold": 8,
+    "pred": 2,
+    "exact": 2,
+    "overlap": 2,
+    "exact_PRF": [
+     1.0,
+     0.25,
+     0.4
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.25,
+     0.4
+    ]
+   },
+   "time": {
+    "gold": 13,
+    "pred": 11,
+    "exact": 8,
+    "overlap": 9,
+    "exact_PRF": [
+     0.727,
+     0.615,
+     0.667
+    ],
+    "overlap_PRF": [
+     0.818,
+     0.692,
+     0.75
+    ]
+   },
+   "measure": {
+    "gold": 29,
+    "pred": 21,
+    "exact": 14,
+    "overlap": 17,
+    "exact_PRF": [
+     0.667,
+     0.483,
+     0.56
+    ],
+    "overlap_PRF": [
+     0.81,
+     0.586,
+     0.68
+    ]
+   },
+   "num": {
+    "gold": 0,
+    "pred": 5,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "foreign": {
+    "gold": 2,
+    "pred": 2,
+    "exact": 1,
+    "overlap": 1,
+    "exact_PRF": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "overlap_PRF": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "p": {
+    "gold": 122,
+    "pred": 122,
+    "exact": 122,
+    "overlap": 122,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 397,
+   "pred": 308,
+   "exact_PRF": [
+    0.75,
+    0.582,
+    0.655
+   ],
+   "overlap_PRF": [
+    0.838,
+    0.65,
+    0.732
+   ]
+  },
+  "micro_structure": {
+   "gold": 122,
+   "pred": 122,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "who": {
+   "compared": 51,
+   "match": 40,
+   "acc": 0.784
+  },
+  "usage": {
+   "calls": 15,
+   "prompt_tokens": 138318,
+   "completion_tokens": 34290,
+   "cached_tokens": 59392,
+   "est_cost_usd_peak": 0.0652,
+   "provider": "deepseek"
+  }
+ },
+ {
+  "id": "ko-knote-28",
+  "tei_agent_version": "0.1.4",
+  "model": "deepseek-flash",
+  "lang": "ko",
+  "genre": "prose_fiction",
+  "presets": [],
+  "accepted": [
+   "rs",
+   "measure",
+   "time"
+  ],
+  "hints": false,
+  "chars": 8336,
+  "gold_blocks": 99,
+  "seconds": 65.1,
+  "detected": {
+   "genre": "prose_fiction",
+   "langs": [
+    "ko"
+   ]
+  },
+  "gold_raw_consistent": true,
+  "text_identical": true,
+  "block_status": {
+   "tagged": 99
+  },
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "scores": {
+   "persName": {
+    "gold": 72,
+    "pred": 54,
+    "exact": 52,
+    "overlap": 52,
+    "exact_PRF": [
+     0.963,
+     0.722,
+     0.825
+    ],
+    "overlap_PRF": [
+     0.963,
+     0.722,
+     0.825
+    ]
+   },
+   "placeName": {
+    "gold": 30,
+    "pred": 38,
+    "exact": 26,
+    "overlap": 28,
+    "exact_PRF": [
+     0.684,
+     0.867,
+     0.765
+    ],
+    "overlap_PRF": [
+     0.737,
+     0.933,
+     0.824
+    ]
+   },
+   "orgName": {
+    "gold": 1,
+    "pred": 7,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rs": {
+    "gold": 69,
+    "pred": 38,
+    "exact": 16,
+    "overlap": 18,
+    "exact_PRF": [
+     0.421,
+     0.232,
+     0.299
+    ],
+    "overlap_PRF": [
+     0.474,
+     0.261,
+     0.336
+    ]
+   },
+   "said": {
+    "gold": 61,
+    "pred": 59,
+    "exact": 59,
+    "overlap": 59,
+    "exact_PRF": [
+     1.0,
+     0.967,
+     0.983
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.967,
+     0.983
+    ]
+   },
+   "date": {
+    "gold": 10,
+    "pred": 1,
+    "exact": 1,
+    "overlap": 1,
+    "exact_PRF": [
+     1.0,
+     0.1,
+     0.182
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.1,
+     0.182
+    ]
+   },
+   "time": {
+    "gold": 4,
+    "pred": 7,
+    "exact": 1,
+    "overlap": 2,
+    "exact_PRF": [
+     0.143,
+     0.25,
+     0.182
+    ],
+    "overlap_PRF": [
+     0.286,
+     0.5,
+     0.364
+    ]
+   },
+   "measure": {
+    "gold": 0,
+    "pred": 4,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "num": {
+    "gold": 0,
+    "pred": 4,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "foreign": {
+    "gold": 1,
+    "pred": 1,
+    "exact": 1,
+    "overlap": 1,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "p": {
+    "gold": 99,
+    "pred": 99,
+    "exact": 99,
+    "overlap": 99,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 248,
+   "pred": 213,
+   "exact_PRF": [
+    0.732,
+    0.629,
+    0.677
+   ],
+   "overlap_PRF": [
+    0.756,
+    0.649,
+    0.698
+   ]
+  },
+  "micro_structure": {
+   "gold": 99,
+   "pred": 99,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "who": {
+   "compared": 59,
+   "match": 48,
+   "acc": 0.814
+  },
+  "usage": {
+   "calls": 15,
+   "prompt_tokens": 134702,
+   "completion_tokens": 27041,
+   "cached_tokens": 55040,
+   "est_cost_usd_peak": 0.0567,
+   "provider": "deepseek"
+  }
+ },
+ {
+  "id": "ko-knote-13",
+  "tei_agent_version": "0.1.4",
+  "model": "deepseek-flash",
+  "lang": "ko",
+  "genre": "prose_fiction",
+  "presets": [],
+  "accepted": [
+   "rs",
+   "measure",
+   "time"
+  ],
+  "hints": false,
+  "chars": 4530,
+  "gold_blocks": 55,
+  "seconds": 53.4,
+  "detected": {
+   "genre": "prose_fiction",
+   "langs": [
+    "ko"
+   ]
+  },
+  "gold_raw_consistent": true,
+  "text_identical": true,
+  "block_status": {
+   "tagged": 55
+  },
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "scores": {
+   "persName": {
+    "gold": 28,
+    "pred": 25,
+    "exact": 21,
+    "overlap": 24,
+    "exact_PRF": [
+     0.84,
+     0.75,
+     0.792
+    ],
+    "overlap_PRF": [
+     0.96,
+     0.857,
+     0.906
+    ]
+   },
+   "placeName": {
+    "gold": 11,
+    "pred": 24,
+    "exact": 11,
+    "overlap": 11,
+    "exact_PRF": [
+     0.458,
+     1.0,
+     0.629
+    ],
+    "overlap_PRF": [
+     0.458,
+     1.0,
+     0.629
+    ]
+   },
+   "orgName": {
+    "gold": 1,
+    "pred": 1,
+    "exact": 1,
+    "overlap": 1,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "rs": {
+    "gold": 123,
+    "pred": 87,
+    "exact": 69,
+    "overlap": 79,
+    "exact_PRF": [
+     0.793,
+     0.561,
+     0.657
+    ],
+    "overlap_PRF": [
+     0.908,
+     0.642,
+     0.752
+    ]
+   },
+   "said": {
+    "gold": 24,
+    "pred": 24,
+    "exact": 24,
+    "overlap": 24,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "q": {
+    "gold": 1,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "date": {
+    "gold": 16,
+    "pred": 10,
+    "exact": 3,
+    "overlap": 7,
+    "exact_PRF": [
+     0.3,
+     0.188,
+     0.231
+    ],
+    "overlap_PRF": [
+     0.7,
+     0.438,
+     0.538
+    ]
+   },
+   "time": {
+    "gold": 8,
+    "pred": 5,
+    "exact": 2,
+    "overlap": 4,
+    "exact_PRF": [
+     0.4,
+     0.25,
+     0.308
+    ],
+    "overlap_PRF": [
+     0.8,
+     0.5,
+     0.615
+    ]
+   },
+   "measure": {
+    "gold": 0,
+    "pred": 1,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "foreign": {
+    "gold": 1,
+    "pred": 1,
+    "exact": 1,
+    "overlap": 1,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "head": {
+    "gold": 7,
+    "pred": 6,
+    "exact": 6,
+    "overlap": 6,
+    "exact_PRF": [
+     1.0,
+     0.857,
+     0.923
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.857,
+     0.923
+    ]
+   },
+   "p": {
+    "gold": 54,
+    "pred": 49,
+    "exact": 48,
+    "overlap": 49,
+    "exact_PRF": [
+     0.98,
+     0.889,
+     0.932
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.907,
+     0.951
+    ]
+   },
+   "closer": {
+    "gold": 1,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "salute": {
+    "gold": 1,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "dateline": {
+    "gold": 1,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "signed": {
+    "gold": 1,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 213,
+   "pred": 178,
+   "exact_PRF": [
+    0.742,
+    0.62,
+    0.675
+   ],
+   "overlap_PRF": [
+    0.848,
+    0.709,
+    0.772
+   ]
+  },
+  "micro_structure": {
+   "gold": 65,
+   "pred": 55,
+   "exact_PRF": [
+    0.982,
+    0.831,
+    0.9
+   ],
+   "overlap_PRF": [
+    1.0,
+    0.846,
+    0.917
+   ]
+  },
+  "who": {
+   "compared": 24,
+   "match": 24,
+   "acc": 1.0
+  },
+  "usage": {
+   "calls": 11,
+   "prompt_tokens": 88662,
+   "completion_tokens": 20216,
+   "cached_tokens": 33536,
+   "est_cost_usd_peak": 0.041,
+   "provider": "deepseek"
+  }
+ },
+ {
+  "id": "ko-knote-18",
+  "tei_agent_version": "0.1.4",
+  "model": "deepseek-flash",
+  "lang": "ko",
+  "genre": "prose_fiction",
+  "presets": [],
+  "accepted": [
+   "rs",
+   "measure",
+   "time"
+  ],
+  "hints": false,
+  "chars": 6594,
+  "gold_blocks": 101,
+  "seconds": 56.7,
+  "detected": {
+   "genre": "prose_fiction",
+   "langs": [
+    "ko"
+   ]
+  },
+  "gold_raw_consistent": true,
+  "text_identical": true,
+  "block_status": {
+   "tagged": 101
+  },
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "scores": {
+   "persName": {
+    "gold": 81,
+    "pred": 71,
+    "exact": 23,
+    "overlap": 71,
+    "exact_PRF": [
+     0.324,
+     0.284,
+     0.303
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.877,
+     0.934
+    ]
+   },
+   "placeName": {
+    "gold": 14,
+    "pred": 47,
+    "exact": 11,
+    "overlap": 11,
+    "exact_PRF": [
+     0.234,
+     0.786,
+     0.361
+    ],
+    "overlap_PRF": [
+     0.234,
+     0.786,
+     0.361
+    ]
+   },
+   "orgName": {
+    "gold": 0,
+    "pred": 7,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rs": {
+    "gold": 84,
+    "pred": 69,
+    "exact": 30,
+    "overlap": 42,
+    "exact_PRF": [
+     0.435,
+     0.357,
+     0.392
+    ],
+    "overlap_PRF": [
+     0.609,
+     0.5,
+     0.549
+    ]
+   },
+   "said": {
+    "gold": 48,
+    "pred": 44,
+    "exact": 44,
+    "overlap": 44,
+    "exact_PRF": [
+     1.0,
+     0.917,
+     0.957
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.917,
+     0.957
+    ]
+   },
+   "q": {
+    "gold": 1,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "date": {
+    "gold": 12,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "time": {
+    "gold": 10,
+    "pred": 11,
+    "exact": 6,
+    "overlap": 6,
+    "exact_PRF": [
+     0.545,
+     0.6,
+     0.571
+    ],
+    "overlap_PRF": [
+     0.545,
+     0.6,
+     0.571
+    ]
+   },
+   "measure": {
+    "gold": 4,
+    "pred": 10,
+    "exact": 4,
+    "overlap": 4,
+    "exact_PRF": [
+     0.4,
+     1.0,
+     0.571
+    ],
+    "overlap_PRF": [
+     0.4,
+     1.0,
+     0.571
+    ]
+   },
+   "num": {
+    "gold": 0,
+    "pred": 4,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "foreign": {
+    "gold": 1,
+    "pred": 1,
+    "exact": 1,
+    "overlap": 1,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "head": {
+    "gold": 4,
+    "pred": 4,
+    "exact": 4,
+    "overlap": 4,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "p": {
+    "gold": 98,
+    "pred": 97,
+    "exact": 97,
+    "overlap": 97,
+    "exact_PRF": [
+     1.0,
+     0.99,
+     0.995
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.99,
+     0.995
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 255,
+   "pred": 264,
+   "exact_PRF": [
+    0.451,
+    0.467,
+    0.459
+   ],
+   "overlap_PRF": [
+    0.678,
+    0.702,
+    0.69
+   ]
+  },
+  "micro_structure": {
+   "gold": 102,
+   "pred": 101,
+   "exact_PRF": [
+    1.0,
+    0.99,
+    0.995
+   ],
+   "overlap_PRF": [
+    1.0,
+    0.99,
+    0.995
+   ]
+  },
+  "who": {
+   "compared": 44,
+   "match": 37,
+   "acc": 0.841
+  },
+  "usage": {
+   "calls": 14,
+   "prompt_tokens": 125236,
+   "completion_tokens": 26930,
+   "cached_tokens": 53760,
+   "est_cost_usd_peak": 0.0541,
+   "provider": "deepseek"
+  }
+ },
+ {
+  "id": "ko-knote-22",
+  "tei_agent_version": "0.1.4",
+  "model": "deepseek-flash",
+  "lang": "ko",
+  "genre": "prose_fiction",
+  "presets": [],
+  "accepted": [
+   "rs",
+   "measure",
+   "time"
+  ],
+  "hints": false,
+  "chars": 7835,
+  "gold_blocks": 105,
+  "seconds": 60.5,
+  "detected": {
+   "genre": "prose_fiction",
+   "langs": [
+    "ko"
+   ]
+  },
+  "gold_raw_consistent": true,
+  "text_identical": true,
+  "block_status": {
+   "tagged": 105
+  },
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "scores": {
+   "persName": {
+    "gold": 55,
+    "pred": 4,
+    "exact": 3,
+    "overlap": 3,
+    "exact_PRF": [
+     0.75,
+     0.055,
+     0.102
+    ],
+    "overlap_PRF": [
+     0.75,
+     0.055,
+     0.102
+    ]
+   },
+   "placeName": {
+    "gold": 8,
+    "pred": 15,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "orgName": {
+    "gold": 0,
+    "pred": 1,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rs": {
+    "gold": 70,
+    "pred": 97,
+    "exact": 36,
+    "overlap": 44,
+    "exact_PRF": [
+     0.371,
+     0.514,
+     0.431
+    ],
+    "overlap_PRF": [
+     0.454,
+     0.629,
+     0.527
+    ]
+   },
+   "said": {
+    "gold": 32,
+    "pred": 31,
+    "exact": 31,
+    "overlap": 31,
+    "exact_PRF": [
+     1.0,
+     0.969,
+     0.984
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.969,
+     0.984
+    ]
+   },
+   "date": {
+    "gold": 2,
+    "pred": 2,
+    "exact": 2,
+    "overlap": 2,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "time": {
+    "gold": 1,
+    "pred": 4,
+    "exact": 1,
+    "overlap": 1,
+    "exact_PRF": [
+     0.25,
+     1.0,
+     0.4
+    ],
+    "overlap_PRF": [
+     0.25,
+     1.0,
+     0.4
+    ]
+   },
+   "measure": {
+    "gold": 14,
+    "pred": 23,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "num": {
+    "gold": 0,
+    "pred": 14,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "foreign": {
+    "gold": 11,
+    "pred": 12,
+    "exact": 10,
+    "overlap": 10,
+    "exact_PRF": [
+     0.833,
+     0.909,
+     0.87
+    ],
+    "overlap_PRF": [
+     0.833,
+     0.909,
+     0.87
+    ]
+   },
+   "p": {
+    "gold": 105,
+    "pred": 105,
+    "exact": 105,
+    "overlap": 105,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 193,
+   "pred": 203,
+   "exact_PRF": [
+    0.409,
+    0.43,
+    0.419
+   ],
+   "overlap_PRF": [
+    0.448,
+    0.472,
+    0.46
+   ]
+  },
+  "micro_structure": {
+   "gold": 105,
+   "pred": 105,
+   "exact_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "overlap_PRF": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "who": {
+   "compared": 31,
+   "match": 15,
+   "acc": 0.484
+  },
+  "usage": {
+   "calls": 16,
+   "prompt_tokens": 136020,
+   "completion_tokens": 28388,
+   "cached_tokens": 62336,
+   "est_cost_usd_peak": 0.0565,
+   "provider": "deepseek"
+  }
+ }
+]

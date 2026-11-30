@@ -1,0 +1,146 @@
+{
+ "baseline | short (6 stories)": {
+  "gold_mentions": 1914,
+  "matched_with_ref": 874,
+  "all": [
+   0.917,
+   0.957,
+   0.937
+  ],
+  "near": [
+   0.903,
+   0.95,
+   0.926
+  ],
+  "far": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "gold_same_pairs": {
+   "all": 13637,
+   "near": 10505,
+   "far": 199
+  }
+ },
+ "baseline | long (2 stories)": {
+  "gold_mentions": 2821,
+  "matched_with_ref": 1870,
+  "all": [
+   0.968,
+   0.993,
+   0.981
+  ],
+  "near": [
+   0.973,
+   0.992,
+   0.982
+  ],
+  "far": [
+   0.966,
+   0.994,
+   0.98
+  ],
+  "gold_same_pairs": {
+   "all": 362834,
+   "near": 55690,
+   "far": 259314
+  }
+ },
+ "agent_project_rules | short (6 stories)": {
+  "gold_mentions": 1914,
+  "matched_with_ref": 1299,
+  "all": [
+   0.946,
+   0.919,
+   0.932
+  ],
+  "near": [
+   0.94,
+   0.913,
+   0.926
+  ],
+  "far": [
+   0.996,
+   0.974,
+   0.985
+  ],
+  "gold_same_pairs": {
+   "all": 25304,
+   "near": 19956,
+   "far": 231
+  }
+ },
+ "agent_project_rules | long (2 stories)": {
+  "gold_mentions": 2821,
+  "matched_with_ref": 2196,
+  "all": [
+   0.967,
+   0.92,
+   0.943
+  ],
+  "near": [
+   0.966,
+   0.922,
+   0.944
+  ],
+  "far": [
+   0.97,
+   0.921,
+   0.945
+  ],
+  "gold_same_pairs": {
+   "all": 464139,
+   "near": 72032,
+   "far": 330182
+  }
+ },
+ "wrapper | short (6 stories)": {
+  "gold_mentions": 1914,
+  "matched_with_ref": 911,
+  "all": [
+   0.948,
+   0.755,
+   0.841
+  ],
+  "near": [
+   0.944,
+   0.785,
+   0.857
+  ],
+  "far": [
+   1.0,
+   0.755,
+   0.861
+  ],
+  "gold_same_pairs": {
+   "all": 16220,
+   "near": 12903,
+   "far": 192
+  }
+ },
+ "wrapper | long (2 stories)": {
+  "gold_mentions": 2821,
+  "matched_with_ref": 1811,
+  "all": [
+   0.985,
+   0.574,
+   0.725
+  ],
+  "near": [
+   0.976,
+   0.699,
+   0.815
+  ],
+  "far": [
+   0.989,
+   0.558,
+   0.714
+  ],
+  "gold_same_pairs": {
+   "all": 277936,
+   "near": 46413,
+   "far": 192803
+  }
+ }
+}

@@ -1,0 +1,540 @@
+[
+ {
+  "id": "ko-knote-24",
+  "chars": 41921,
+  "exemplar": "knote-dongbaek",
+  "finish": "stop",
+  "usage": {
+   "completion_tokens": 51963,
+   "prompt_tokens": 34451,
+   "total_tokens": 86414,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 34451
+  },
+  "seconds": 216.4,
+  "well_formed": true,
+  "valid": false,
+  "schema_errors": 1,
+  "errors_sample": [
+   "Did not expect element head there"
+  ],
+  "text_identical": true,
+  "chars_gold": 31017,
+  "chars_pred": 31017,
+  "char_ops": 0,
+  "scores": {
+   "persName": {
+    "gold": 477,
+    "pred": 289,
+    "exact": 182,
+    "overlap": 289,
+    "exact_PRF": [
+     0.63,
+     0.382,
+     0.475
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.606,
+     0.755
+    ]
+   },
+   "placeName": {
+    "gold": 22,
+    "pred": 25,
+    "exact": 17,
+    "overlap": 18,
+    "exact_PRF": [
+     0.68,
+     0.773,
+     0.723
+    ],
+    "overlap_PRF": [
+     0.72,
+     0.818,
+     0.766
+    ]
+   },
+   "orgName": {
+    "gold": 53,
+    "pred": 48,
+    "exact": 45,
+    "overlap": 47,
+    "exact_PRF": [
+     0.938,
+     0.849,
+     0.891
+    ],
+    "overlap_PRF": [
+     0.979,
+     0.887,
+     0.931
+    ]
+   },
+   "rs": {
+    "gold": 890,
+    "pred": 661,
+    "exact": 406,
+    "overlap": 552,
+    "exact_PRF": [
+     0.614,
+     0.456,
+     0.524
+    ],
+    "overlap_PRF": [
+     0.835,
+     0.62,
+     0.712
+    ]
+   },
+   "said": {
+    "gold": 286,
+    "pred": 130,
+    "exact": 130,
+    "overlap": 130,
+    "exact_PRF": [
+     1.0,
+     0.455,
+     0.625
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.455,
+     0.625
+    ]
+   },
+   "date": {
+    "gold": 39,
+    "pred": 39,
+    "exact": 18,
+    "overlap": 23,
+    "exact_PRF": [
+     0.462,
+     0.462,
+     0.462
+    ],
+    "overlap_PRF": [
+     0.59,
+     0.59,
+     0.59
+    ]
+   },
+   "time": {
+    "gold": 39,
+    "pred": 36,
+    "exact": 20,
+    "overlap": 23,
+    "exact_PRF": [
+     0.556,
+     0.513,
+     0.533
+    ],
+    "overlap_PRF": [
+     0.639,
+     0.59,
+     0.613
+    ]
+   },
+   "measure": {
+    "gold": 0,
+    "pred": 56,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "foreign": {
+    "gold": 6,
+    "pred": 7,
+    "exact": 5,
+    "overlap": 6,
+    "exact_PRF": [
+     0.714,
+     0.833,
+     0.769
+    ],
+    "overlap_PRF": [
+     0.857,
+     1.0,
+     0.923
+    ]
+   },
+   "term": {
+    "gold": 3,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "head": {
+    "gold": 6,
+    "pred": 6,
+    "exact": 6,
+    "overlap": 6,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "p": {
+    "gold": 341,
+    "pred": 337,
+    "exact": 334,
+    "overlap": 337,
+    "exact_PRF": [
+     0.991,
+     0.979,
+     0.985
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.988,
+     0.994
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 1815,
+   "pred": 1291,
+   "exact_PRF": [
+    0.637,
+    0.453,
+    0.53
+   ],
+   "overlap_PRF": [
+    0.843,
+    0.599,
+    0.701
+   ]
+  },
+  "micro_structure": {
+   "gold": 347,
+   "pred": 343,
+   "exact_PRF": [
+    0.991,
+    0.98,
+    0.986
+   ],
+   "overlap_PRF": [
+    1.0,
+    0.988,
+    0.994
+   ]
+  }
+ },
+ {
+  "id": "ko-knote-08",
+  "chars": 47980,
+  "exemplar": "knote-dongbaek",
+  "finish": "stop",
+  "usage": {
+   "completion_tokens": 59321,
+   "prompt_tokens": 38735,
+   "total_tokens": 98056,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 0,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 38735
+  },
+  "seconds": 234.1,
+  "well_formed": true,
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "text_identical": false,
+  "chars_gold": 35744,
+  "chars_pred": 35740,
+  "char_ops": 5,
+  "scores": {
+   "persName": {
+    "gold": 735,
+    "pred": 716,
+    "exact": 675,
+    "overlap": 677,
+    "exact_PRF": [
+     0.943,
+     0.918,
+     0.93
+    ],
+    "overlap_PRF": [
+     0.946,
+     0.921,
+     0.933
+    ]
+   },
+   "placeName": {
+    "gold": 105,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "orgName": {
+    "gold": 10,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "rs": {
+    "gold": 747,
+    "pred": 496,
+    "exact": 457,
+    "overlap": 461,
+    "exact_PRF": [
+     0.921,
+     0.612,
+     0.735
+    ],
+    "overlap_PRF": [
+     0.929,
+     0.617,
+     0.742
+    ]
+   },
+   "said": {
+    "gold": 381,
+    "pred": 236,
+    "exact": 226,
+    "overlap": 236,
+    "exact_PRF": [
+     0.958,
+     0.593,
+     0.733
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.619,
+     0.765
+    ]
+   },
+   "q": {
+    "gold": 2,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "date": {
+    "gold": 25,
+    "pred": 36,
+    "exact": 14,
+    "overlap": 19,
+    "exact_PRF": [
+     0.389,
+     0.56,
+     0.459
+    ],
+    "overlap_PRF": [
+     0.528,
+     0.76,
+     0.623
+    ]
+   },
+   "time": {
+    "gold": 38,
+    "pred": 40,
+    "exact": 31,
+    "overlap": 31,
+    "exact_PRF": [
+     0.775,
+     0.816,
+     0.795
+    ],
+    "overlap_PRF": [
+     0.775,
+     0.816,
+     0.795
+    ]
+   },
+   "measure": {
+    "gold": 2,
+    "pred": 68,
+    "exact": 2,
+    "overlap": 2,
+    "exact_PRF": [
+     0.029,
+     1.0,
+     0.057
+    ],
+    "overlap_PRF": [
+     0.029,
+     1.0,
+     0.057
+    ]
+   },
+   "foreign": {
+    "gold": 80,
+    "pred": 71,
+    "exact": 71,
+    "overlap": 71,
+    "exact_PRF": [
+     1.0,
+     0.887,
+     0.94
+    ],
+    "overlap_PRF": [
+     1.0,
+     0.887,
+     0.94
+    ]
+   },
+   "term": {
+    "gold": 6,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "title": {
+    "gold": 4,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "head": {
+    "gold": 12,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "p": {
+    "gold": 836,
+    "pred": 733,
+    "exact": 721,
+    "overlap": 721,
+    "exact_PRF": [
+     0.984,
+     0.862,
+     0.919
+    ],
+    "overlap_PRF": [
+     0.984,
+     0.862,
+     0.919
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 2135,
+   "pred": 1663,
+   "exact_PRF": [
+    0.888,
+    0.691,
+    0.777
+   ],
+   "overlap_PRF": [
+    0.9,
+    0.701,
+    0.788
+   ]
+  },
+  "micro_structure": {
+   "gold": 848,
+   "pred": 733,
+   "exact_PRF": [
+    0.984,
+    0.85,
+    0.912
+   ],
+   "overlap_PRF": [
+    0.984,
+    0.85,
+    0.912
+   ]
+  }
+ }
+]

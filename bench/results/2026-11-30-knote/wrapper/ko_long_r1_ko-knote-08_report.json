@@ -1,0 +1,56 @@
+{
+ "label": "ko_long_r1",
+ "id": "ko-knote-08",
+ "chunks": 20,
+ "seconds": 110.2,
+ "status": {
+  "tagged": 15,
+  "repaired": 5,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 5,
+ "first_problems": [
+  [
+   "The source text was changed:",
+   "your text '가정교사강엘리자베트는가' should read '1가정교사강엘리자베트는가' (whitespace ignored)"
+  ],
+  [
+   "The source text was changed:",
+   "your text '것―───이환과자기의새――──이것이이제화제가되' should read '것―───이환과자기의새─―──이것이이제화제가되' (whitespace ignored)"
+  ],
+  [
+   "The source text was changed:",
+   "your text '유로되었다.마치최면술에被術者가施術者의명령을절' should read '유로되었다.마치최면술에피술자(被術者)가시술자(施術者' (whitespace ignored)",
+   "your text '었다.마치최면술에被術者가施術者의명령을절대로복' should read '치최면술에피술자(被術者)가시술자(施術者)의명령' (whitespace ignored)",
+   "your text '다.마치최면술에被術者가施術者의명령을절대로복종' should read '면술에피술자(被術者)가시술자(施術者)의명령을절대로복' (whitespace ignored)"
+  ],
+  [
+   "The source text was changed:",
+   "your text '『저런!원저런!』이튿날' should read '12『저런!원저런!』이튿날' (whitespace ignored)",
+   "your text '다는표정이똑똑히보였다.『역시가련한것이루구나!』' should read '다는표정이똑똑히보였다.'역시가련한것이루구나!'' (whitespace ignored)",
+   "your text '『역시가련한것이루구나!』그는속으로고함을쳤다.『' should read ''역시가련한것이루구나!'그는속으로고함을쳤다.'' (whitespace ignored)"
+  ],
+  [
+   "The source text was changed:",
+   "your text '겠다'든'응,다녀올란다'든지좀더친절히똑똑히대답' should read '겠다'든'응,다녀올란다/said든지좀더친절히똑똑히대답' (whitespace ignored)"
+  ]
+ ],
+ "well_formed": true,
+ "valid": false,
+ "errors": [
+  "Invalid attribute when for element time",
+  "Invalid attribute when for element time",
+  "Invalid attribute when for element time",
+  "Invalid attribute when for element time",
+  "Invalid attribute when for element date"
+ ],
+ "text_identical": true,
+ "ent_f1": 0.608,
+ "str_f1": 0.971,
+ "usage": {
+  "prompt": 141223,
+  "completion": 77234,
+  "cached": 97792,
+  "calls": 25
+ }
+}

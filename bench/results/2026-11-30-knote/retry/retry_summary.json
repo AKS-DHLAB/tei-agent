@@ -1,0 +1,586 @@
+[
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-03",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.691,
+   "str_f1": 1.0
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.691,
+   "str_f1": 1.0
+  }
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-15",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": false,
+   "ent_f1": 0.543,
+   "str_f1": 1.0
+  },
+  "retried": true,
+  "seconds": 31.1,
+  "usage": {
+   "completion_tokens": 8503,
+   "prompt_tokens": 16577,
+   "total_tokens": 25080,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 3200,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 3200,
+   "prompt_cache_miss_tokens": 13377
+  },
+  "problems": [
+   "The source text was changed:",
+   "your text '이나밥처먹구그걸못치워.\"\"에이구,칵죽구나말디.' should read '이나밥처먹구그걸못치워.\"에이구,칵죽구나말디.' (whitespace ignored)"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": false,
+   "ent_f1": 0.543,
+   "str_f1": 1.0
+  },
+  "final_errors": [],
+  "final_diffs": [
+   "your text '이나밥처먹구그걸못치워.\"\"에이구,칵죽구나말디.' should read '이나밥처먹구그걸못치워.\"에이구,칵죽구나말디.' (whitespace ignored)"
+  ]
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-28",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.597,
+   "str_f1": 1.0
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.597,
+   "str_f1": 1.0
+  }
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-13",
+  "first": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": true,
+   "ent_f1": 0.578,
+   "str_f1": 0.837
+  },
+  "retried": true,
+  "seconds": 23.4,
+  "usage": {
+   "completion_tokens": 6524,
+   "prompt_tokens": 13346,
+   "total_tokens": 19870,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 3200,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 3200,
+   "prompt_cache_miss_tokens": 10146
+  },
+  "problems": [
+   "The document is not valid against tei_all 4.12.0:",
+   "Invalid attribute quantity for element measure",
+   "Invalid attribute quantity for element measure"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.578,
+   "str_f1": 0.837
+  },
+  "final_errors": [],
+  "final_diffs": []
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-18",
+  "first": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": false,
+   "ent_f1": 0.503,
+   "str_f1": 0.956
+  },
+  "retried": true,
+  "seconds": 30.9,
+  "usage": {
+   "completion_tokens": 8159,
+   "prompt_tokens": 16232,
+   "total_tokens": 24391,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 3200,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 3200,
+   "prompt_cache_miss_tokens": 13032
+  },
+  "problems": [
+   "The source text was changed:",
+   "your text '것을선전이라고그런단다.명환이는그말을듣고,\"옳' should read '것을선전이라고그런단다.\"명환이는그말을듣고,\"옳' (whitespace ignored)",
+   "The document is not valid against tei_all 4.12.0:",
+   "Did not expect element partDesc there",
+   "Invalid attribute quantity for element rs",
+   "Invalid attribute quantity for element rs"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": false,
+   "ent_f1": 0.503,
+   "str_f1": 0.956
+  },
+  "final_errors": [],
+  "final_diffs": [
+   "your text '것을선전이라고그런단다.명환이는그말을듣고,\"옳' should read '것을선전이라고그런단다.\"명환이는그말을듣고,\"옳' (whitespace ignored)"
+  ]
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-22",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.435,
+   "str_f1": 1.0
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.435,
+   "str_f1": 1.0
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-03",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.471,
+   "str_f1": 1.0
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.471,
+   "str_f1": 1.0
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-15",
+  "first": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": true,
+   "ent_f1": 0.547,
+   "str_f1": 1.0
+  },
+  "retried": true,
+  "seconds": 32.7,
+  "usage": {
+   "completion_tokens": 8814,
+   "prompt_tokens": 17042,
+   "total_tokens": 25856,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 7808,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 7808,
+   "prompt_cache_miss_tokens": 9234
+  },
+  "problems": [
+   "The document is not valid against tei_all 4.12.0:",
+   "Did not expect element partDesc there",
+   "Invalid attribute quantity for element measure",
+   "Invalid attribute quantity for element measure",
+   "Invalid attribute quantity for element measure",
+   "Invalid attribute quantity for element measure",
+   "Invalid attribute quantity for element measure",
+   "Invalid attribute quantity for element measure"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.547,
+   "str_f1": 1.0
+  },
+  "final_errors": [],
+  "final_diffs": []
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-28",
+  "first": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": true,
+   "ent_f1": 0.593,
+   "str_f1": 1.0
+  },
+  "retried": true,
+  "seconds": 39.0,
+  "usage": {
+   "completion_tokens": 9910,
+   "prompt_tokens": 19875,
+   "total_tokens": 29785,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 3200,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 3200,
+   "prompt_cache_miss_tokens": 16675
+  },
+  "problems": [
+   "The document is not valid against tei_all 4.12.0:",
+   "Invalid attribute quantity for element measure"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.593,
+   "str_f1": 1.0
+  },
+  "final_errors": [],
+  "final_diffs": []
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-13",
+  "first": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": true,
+   "ent_f1": 0.572,
+   "str_f1": 0.837
+  },
+  "retried": true,
+  "seconds": 22.4,
+  "usage": {
+   "completion_tokens": 6160,
+   "prompt_tokens": 13013,
+   "total_tokens": 19173,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 6656,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 6656,
+   "prompt_cache_miss_tokens": 6357
+  },
+  "problems": [
+   "The document is not valid against tei_all 4.12.0:",
+   "Invalid attribute quantity for element measure",
+   "Invalid attribute quantity for element measure"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.572,
+   "str_f1": 0.837
+  },
+  "final_errors": [],
+  "final_diffs": []
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-18",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": false,
+   "ent_f1": 0.499,
+   "str_f1": 0.956
+  },
+  "retried": true,
+  "seconds": 43.1,
+  "usage": {
+   "completion_tokens": 7907,
+   "prompt_tokens": 15998,
+   "total_tokens": 23905,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 7936,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 7936,
+   "prompt_cache_miss_tokens": 8062
+  },
+  "problems": [
+   "The source text was changed:",
+   "your text '것을선전이라고그런단다.명환이는그말을듣고,\"옳' should read '것을선전이라고그런단다.\"명환이는그말을듣고,\"옳' (whitespace ignored)"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": false,
+   "ent_f1": 0.499,
+   "str_f1": 0.956
+  },
+  "final_errors": [],
+  "final_diffs": [
+   "your text '것을선전이라고그런단다.명환이는그말을듣고,\"옳' should read '것을선전이라고그런단다.\"명환이는그말을듣고,\"옳' (whitespace ignored)"
+  ]
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-22",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.431,
+   "str_f1": 1.0
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.431,
+   "str_f1": 1.0
+  }
+ },
+ {
+  "label": "ko_long_r1",
+  "id": "ko-knote-24",
+  "first": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": true,
+   "ent_f1": 0.53,
+   "str_f1": 0.986
+  },
+  "retried": true,
+  "seconds": 198.1,
+  "usage": {
+   "completion_tokens": 52002,
+   "prompt_tokens": 86466,
+   "total_tokens": 138468,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 34432,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 34432,
+   "prompt_cache_miss_tokens": 52034
+  },
+  "problems": [
+   "The document is not valid against tei_all 4.12.0:",
+   "Did not expect element head there"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.53,
+   "str_f1": 0.986
+  },
+  "final_errors": [],
+  "final_diffs": []
+ },
+ {
+  "label": "ko_long_r1",
+  "id": "ko-knote-08",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": false,
+   "ent_f1": 0.777,
+   "str_f1": 0.912
+  },
+  "retried": true,
+  "seconds": 217.1,
+  "usage": {
+   "completion_tokens": 59332,
+   "prompt_tokens": 98289,
+   "total_tokens": 157621,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 38656,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 38656,
+   "prompt_cache_miss_tokens": 59633
+  },
+  "problems": [
+   "The source text was changed:",
+   "your text '것―───이환과자기의새――──이것이이제화제가되' should read '것―───이환과자기의새─―──이것이이제화제가되' (whitespace ignored)",
+   "your text '니라서울에자기사랑이환이있고자기에게끝없이동정하' should read '니라서울에자기사랑이환이가있고자기에게끝없이동정하' (whitespace ignored)",
+   "your text '뒤숭숭하였다.염통은한분동안에여든일곱번이나뛰놀' should read '뒤숭숭하였다.염통은한분(分)동안에여든일곱번이나뛰놀' (whitespace ignored)"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.778,
+   "str_f1": 0.912
+  },
+  "final_errors": [],
+  "final_diffs": []
+ },
+ {
+  "label": "en_r1",
+  "id": "en-eltec-tupper",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.923
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.923
+  }
+ },
+ {
+  "label": "de_r1",
+  "id": "de-drama-kleist",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.97
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.97
+  }
+ },
+ {
+  "label": "en_r2",
+  "id": "en-eltec-tupper",
+  "first": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.923
+  },
+  "retried": true,
+  "seconds": 10.1,
+  "usage": {
+   "completion_tokens": 2368,
+   "prompt_tokens": 5801,
+   "total_tokens": 8169,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 3328,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 3328,
+   "prompt_cache_miss_tokens": 2473
+  },
+  "problems": [
+   "The document is not valid against tei_all 4.12.0:",
+   "Invalid attribute when for element date"
+  ],
+  "final": {
+   "well_formed": true,
+   "valid": false,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.923
+  },
+  "final_errors": [
+   "Invalid attribute when for element date"
+  ],
+  "final_diffs": []
+ },
+ {
+  "label": "de_r2",
+  "id": "de-drama-kleist",
+  "first": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.97
+  },
+  "retried": false,
+  "final": {
+   "well_formed": true,
+   "valid": true,
+   "text_identical": true,
+   "ent_f1": 0.0,
+   "str_f1": 0.97
+  }
+ }
+]

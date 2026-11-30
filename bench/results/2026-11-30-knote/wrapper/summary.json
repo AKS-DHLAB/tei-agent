@@ -1,0 +1,551 @@
+[
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-03",
+  "chunks": 4,
+  "seconds": 28.1,
+  "status": {
+   "tagged": 3,
+   "repaired": 1,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 1,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '촌락에비치었는데기와집에舍廊門열어놓은생원님들은' should read '촌락에비치었는데기와집에사곽문(舍廊門)열어놓은생원님들' (whitespace ignored)",
+    "your text '비치었는데기와집에舍廊門열어놓은생원님들은,濛濛' should read '데기와집에사곽문(舍廊門)열어놓은생원님들은,몽몽' (whitespace ignored)",
+    "your text '廊門열어놓은생원님들은,濛濛한쑥내로蚊群을방비하' should read '門)열어놓은생원님들은,몽몽(濛濛)한쑥내로문군(蚊群' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Invalid attribute when for element date"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.573,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 26698,
+   "completion": 9586,
+   "cached": 25088,
+   "calls": 5
+  }
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-15",
+  "chunks": 3,
+  "seconds": 16.6,
+  "status": {
+   "tagged": 3,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.514,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 14676,
+   "completion": 9053,
+   "cached": 9600,
+   "calls": 3
+  }
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-28",
+  "chunks": 4,
+  "seconds": 28.1,
+  "status": {
+   "tagged": 4,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.496,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 19952,
+   "completion": 9726,
+   "cached": 12800,
+   "calls": 4
+  }
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-13",
+  "chunks": 2,
+  "seconds": 32.5,
+  "status": {
+   "tagged": 1,
+   "repaired": 1,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 1,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '먼산은푸른안개에윤곽이아' should read '1먼산은푸른안개에윤곽이아' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.56,
+  "str_f1": 0.868,
+  "usage": {
+   "prompt": 18244,
+   "completion": 8713,
+   "cached": 14336,
+   "calls": 3
+  }
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-18",
+  "chunks": 3,
+  "seconds": 27.5,
+  "status": {
+   "tagged": 2,
+   "repaired": 1,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 1,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '학교에서는공부도잘하고,' should read '1학교에서는공부도잘하고,' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Invalid attribute when for element date",
+   "Invalid attribute when for element date",
+   "Did not expect element head there"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.482,
+  "str_f1": 0.975,
+  "usage": {
+   "prompt": 23159,
+   "completion": 10790,
+   "cached": 17920,
+   "calls": 4
+  }
+ },
+ {
+  "label": "ko_short_r1",
+  "id": "ko-knote-22",
+  "chunks": 4,
+  "seconds": 29.3,
+  "status": {
+   "tagged": 3,
+   "repaired": 1,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 1,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '불새에허리를펴고누워서{講談全集}을읽으면서이따' should read '불새에허리를펴고누워서{강담전집(講談全集)}을읽으면서이' (whitespace ignored)",
+    "your text '리를펴고누워서{講談全集}을읽으면서이따금버드나' should read '워서{강담전집(講談全集)}을읽으면서이따금버드나' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.433,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 27045,
+   "completion": 11121,
+   "cached": 25984,
+   "calls": 5
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-03",
+  "chunks": 4,
+  "seconds": 20.0,
+  "status": {
+   "tagged": 4,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Invalid attribute when for element date"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.59,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 19089,
+   "completion": 7573,
+   "cached": 18304,
+   "calls": 4
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-15",
+  "chunks": 3,
+  "seconds": 26.4,
+  "status": {
+   "tagged": 3,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.555,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 14676,
+   "completion": 9488,
+   "cached": 14208,
+   "calls": 3
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-28",
+  "chunks": 4,
+  "seconds": 24.4,
+  "status": {
+   "tagged": 4,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.493,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 19952,
+   "completion": 10040,
+   "cached": 19200,
+   "calls": 4
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-13",
+  "chunks": 2,
+  "seconds": 30.6,
+  "status": {
+   "tagged": 1,
+   "repaired": 1,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 1,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '먼산은푸른안개에윤곽이아' should read '1먼산은푸른안개에윤곽이아' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.522,
+  "str_f1": 0.868,
+  "usage": {
+   "prompt": 18242,
+   "completion": 8617,
+   "cached": 17664,
+   "calls": 3
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-18",
+  "chunks": 3,
+  "seconds": 27.4,
+  "status": {
+   "tagged": 2,
+   "repaired": 1,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 1,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '학교에서는공부도잘하고,' should read '1학교에서는공부도잘하고,' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Did not expect element head there"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.483,
+  "str_f1": 0.985,
+  "usage": {
+   "prompt": 23138,
+   "completion": 10802,
+   "cached": 22400,
+   "calls": 4
+  }
+ },
+ {
+  "label": "ko_short_r2",
+  "id": "ko-knote-22",
+  "chunks": 4,
+  "seconds": 27.9,
+  "status": {
+   "tagged": 3,
+   "repaired": 1,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 1,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '불새에허리를펴고누워서{講談全集}을읽으면서이따' should read '불새에허리를펴고누워서{강담전집(講談全集)}을읽으면서이' (whitespace ignored)",
+    "your text '리를펴고누워서{講談全集}을읽으면서이따금버드나' should read '워서{강담전집(講談全集)}을읽으면서이따금버드나' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.417,
+  "str_f1": 1.0,
+  "usage": {
+   "prompt": 27132,
+   "completion": 11317,
+   "cached": 26112,
+   "calls": 5
+  }
+ },
+ {
+  "label": "ko_long_r1",
+  "id": "ko-knote-24",
+  "chunks": 18,
+  "seconds": 78.6,
+  "status": {
+   "tagged": 16,
+   "repaired": 2,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 2,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '데리고방으로들어갔다.캉(坑)에있는팡둥의아내인듯' should read '데리고방으로들어갔다.캉〔坑〕에있는팡둥의아내인듯' (whitespace ignored)",
+    "your text '고방으로들어갔다.캉(坑)에있는팡둥의아내인듯한나' should read '고방으로들어갔다.캉〔坑〕에있는팡둥의아내인듯한나' (whitespace ignored)"
+   ],
+   [
+    "The source text was changed:",
+    "your text '.그러나추운것은모르겠고그는시간이지날수록머리에인소' should read '.그러나추운것은모르겠고시간이지날수록머리에인소' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Invalid attribute when for element date"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.501,
+  "str_f1": 0.99,
+  "usage": {
+   "prompt": 107986,
+   "completion": 57455,
+   "cached": 73472,
+   "calls": 20
+  }
+ },
+ {
+  "label": "ko_long_r1",
+  "id": "ko-knote-08",
+  "chunks": 20,
+  "seconds": 110.2,
+  "status": {
+   "tagged": 15,
+   "repaired": 5,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 5,
+  "first_problems": [
+   [
+    "The source text was changed:",
+    "your text '가정교사강엘리자베트는가' should read '1가정교사강엘리자베트는가' (whitespace ignored)"
+   ],
+   [
+    "The source text was changed:",
+    "your text '것―───이환과자기의새――──이것이이제화제가되' should read '것―───이환과자기의새─―──이것이이제화제가되' (whitespace ignored)"
+   ],
+   [
+    "The source text was changed:",
+    "your text '유로되었다.마치최면술에被術者가施術者의명령을절' should read '유로되었다.마치최면술에피술자(被術者)가시술자(施術者' (whitespace ignored)",
+    "your text '었다.마치최면술에被術者가施術者의명령을절대로복' should read '치최면술에피술자(被術者)가시술자(施術者)의명령' (whitespace ignored)",
+    "your text '다.마치최면술에被術者가施術者의명령을절대로복종' should read '면술에피술자(被術者)가시술자(施術者)의명령을절대로복' (whitespace ignored)"
+   ],
+   [
+    "The source text was changed:",
+    "your text '『저런!원저런!』이튿날' should read '12『저런!원저런!』이튿날' (whitespace ignored)",
+    "your text '다는표정이똑똑히보였다.『역시가련한것이루구나!』' should read '다는표정이똑똑히보였다.'역시가련한것이루구나!'' (whitespace ignored)",
+    "your text '『역시가련한것이루구나!』그는속으로고함을쳤다.『' should read ''역시가련한것이루구나!'그는속으로고함을쳤다.'' (whitespace ignored)"
+   ],
+   [
+    "The source text was changed:",
+    "your text '겠다'든'응,다녀올란다'든지좀더친절히똑똑히대답' should read '겠다'든'응,다녀올란다/said든지좀더친절히똑똑히대답' (whitespace ignored)"
+   ]
+  ],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Invalid attribute when for element time",
+   "Invalid attribute when for element time",
+   "Invalid attribute when for element time",
+   "Invalid attribute when for element time",
+   "Invalid attribute when for element date"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.608,
+  "str_f1": 0.971,
+  "usage": {
+   "prompt": 141223,
+   "completion": 77234,
+   "cached": 97792,
+   "calls": 25
+  }
+ },
+ {
+  "label": "en_r1",
+  "id": "en-eltec-tupper",
+  "chunks": 4,
+  "seconds": 5.3,
+  "status": {
+   "tagged": 4,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Invalid attribute when for element date",
+   "Did not expect element p there"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.0,
+  "str_f1": 0.923,
+  "usage": {
+   "prompt": 8566,
+   "completion": 2129,
+   "cached": 512,
+   "calls": 4
+  }
+ },
+ {
+  "label": "de_r1",
+  "id": "de-drama-kleist",
+  "chunks": 3,
+  "seconds": 10.0,
+  "status": {
+   "tagged": 3,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Did not expect element sp there"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.0,
+  "str_f1": 0.959,
+  "usage": {
+   "prompt": 7601,
+   "completion": 2923,
+   "cached": 384,
+   "calls": 3
+  }
+ },
+ {
+  "label": "en_r2",
+  "id": "en-eltec-tupper",
+  "chunks": 4,
+  "seconds": 4.4,
+  "status": {
+   "tagged": 4,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": false,
+  "errors": [
+   "Invalid attribute when for element date"
+  ],
+  "text_identical": true,
+  "ent_f1": 0.0,
+  "str_f1": 0.923,
+  "usage": {
+   "prompt": 8566,
+   "completion": 2117,
+   "cached": 7680,
+   "calls": 4
+  }
+ },
+ {
+  "label": "de_r2",
+  "id": "de-drama-kleist",
+  "chunks": 3,
+  "seconds": 14.1,
+  "status": {
+   "tagged": 3,
+   "repaired": 0,
+   "fallback": 0
+  },
+  "first_attempt_changed_text": 0,
+  "first_problems": [],
+  "well_formed": true,
+  "valid": true,
+  "errors": [],
+  "text_identical": true,
+  "ent_f1": 0.0,
+  "str_f1": 0.974,
+  "usage": {
+   "prompt": 7601,
+   "completion": 2946,
+   "cached": 6912,
+   "calls": 3
+  }
+ }
+]

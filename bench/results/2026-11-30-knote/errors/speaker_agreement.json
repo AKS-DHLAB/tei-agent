@@ -1,0 +1,32 @@
+{
+ "baseline_r1": {
+  "match": 178,
+  "compared": 239,
+  "agreement": 0.745
+ },
+ "baseline_r2": {
+  "match": 174,
+  "compared": 237,
+  "agreement": 0.734
+ },
+ "agent_neutral_r1": {
+  "match": 193,
+  "compared": 239,
+  "agreement": 0.808
+ },
+ "agent_neutral_r2": {
+  "match": 182,
+  "compared": 231,
+  "agreement": 0.788
+ },
+ "agent_preset_r1": {
+  "match": 186,
+  "compared": 246,
+  "agreement": 0.756
+ },
+ "agent_preset_r2": {
+  "match": 181,
+  "compared": 242,
+  "agreement": 0.748
+ }
+}

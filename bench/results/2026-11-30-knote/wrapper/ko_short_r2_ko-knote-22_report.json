@@ -1,0 +1,31 @@
+{
+ "label": "ko_short_r2",
+ "id": "ko-knote-22",
+ "chunks": 4,
+ "seconds": 27.9,
+ "status": {
+  "tagged": 3,
+  "repaired": 1,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 1,
+ "first_problems": [
+  [
+   "The source text was changed:",
+   "your text '불새에허리를펴고누워서{講談全集}을읽으면서이따' should read '불새에허리를펴고누워서{강담전집(講談全集)}을읽으면서이' (whitespace ignored)",
+   "your text '리를펴고누워서{講談全集}을읽으면서이따금버드나' should read '워서{강담전집(講談全集)}을읽으면서이따금버드나' (whitespace ignored)"
+  ]
+ ],
+ "well_formed": true,
+ "valid": true,
+ "errors": [],
+ "text_identical": true,
+ "ent_f1": 0.417,
+ "str_f1": 1.0,
+ "usage": {
+  "prompt": 27132,
+  "completion": 11317,
+  "cached": 26112,
+  "calls": 5
+ }
+}

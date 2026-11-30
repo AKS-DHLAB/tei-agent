@@ -1,0 +1,24 @@
+{
+ "held-out": {
+  "agree": 90,
+  "both": 12,
+  "label_other": 16,
+  "label_person": 49,
+  "missed_rs": 18,
+  "boundary": 6,
+  "missed_other": 2,
+  "extra_rec": 25,
+  "extra_other": 2
+ },
+ "dev": {
+  "boundary": 94,
+  "agree": 834,
+  "missed_other": 40,
+  "label_person": 111,
+  "both": 139,
+  "missed_rs": 110,
+  "label_other": 44,
+  "extra_other": 77,
+  "extra_rec": 51
+ }
+}

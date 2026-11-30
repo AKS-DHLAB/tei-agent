@@ -1,0 +1,58 @@
+{
+ "items": [
+  {
+   "id": "ko-knote-03",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "dev"
+  },
+  {
+   "id": "ko-knote-15",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "dev"
+  },
+  {
+   "id": "ko-knote-28",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "dev"
+  },
+  {
+   "id": "ko-knote-13",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "dev-later"
+  },
+  {
+   "id": "ko-knote-18",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "dev-later"
+  },
+  {
+   "id": "ko-knote-22",
+   "lang": "ko",
+   "genre": "prose_fiction",
+   "presets": [
+    "knote_conventions"
+   ],
+   "note": "heldout"
+  }
+ ]
+}

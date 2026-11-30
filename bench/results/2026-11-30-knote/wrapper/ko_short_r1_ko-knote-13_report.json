@@ -1,0 +1,30 @@
+{
+ "label": "ko_short_r1",
+ "id": "ko-knote-13",
+ "chunks": 2,
+ "seconds": 32.5,
+ "status": {
+  "tagged": 1,
+  "repaired": 1,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 1,
+ "first_problems": [
+  [
+   "The source text was changed:",
+   "your text '먼산은푸른안개에윤곽이아' should read '1먼산은푸른안개에윤곽이아' (whitespace ignored)"
+  ]
+ ],
+ "well_formed": true,
+ "valid": true,
+ "errors": [],
+ "text_identical": true,
+ "ent_f1": 0.56,
+ "str_f1": 0.868,
+ "usage": {
+  "prompt": 18244,
+  "completion": 8713,
+  "cached": 14336,
+  "calls": 3
+ }
+}

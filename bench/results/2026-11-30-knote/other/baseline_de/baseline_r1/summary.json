@@ -1,0 +1,174 @@
+[
+ {
+  "id": "de-drama-kleist",
+  "chars": 6081,
+  "exemplar": "gerdracor-emilia",
+  "finish": "stop",
+  "usage": {
+   "completion_tokens": 3424,
+   "prompt_tokens": 3852,
+   "total_tokens": 7276,
+   "completion_tokens_details": null,
+   "prompt_tokens_details": {
+    "audio_tokens": null,
+    "cache_write_tokens": null,
+    "cached_tokens": 128,
+    "image_tokens": null,
+    "text_tokens": null
+   },
+   "prompt_cache_hit_tokens": 128,
+   "prompt_cache_miss_tokens": 3724
+  },
+  "seconds": 14.6,
+  "well_formed": true,
+  "valid": true,
+  "schema_errors": 0,
+  "errors_sample": [],
+  "text_identical": true,
+  "chars_gold": 5043,
+  "chars_pred": 5043,
+  "char_ops": 0,
+  "scores": {
+   "foreign": {
+    "gold": 0,
+    "pred": 1,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "head": {
+    "gold": 3,
+    "pred": 3,
+    "exact": 3,
+    "overlap": 3,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "l": {
+    "gold": 131,
+    "pred": 131,
+    "exact": 131,
+    "overlap": 131,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "lg": {
+    "gold": 10,
+    "pred": 0,
+    "exact": 0,
+    "overlap": 0,
+    "exact_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "overlap_PRF": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "sp": {
+    "gold": 9,
+    "pred": 9,
+    "exact": 9,
+    "overlap": 9,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "speaker": {
+    "gold": 9,
+    "pred": 9,
+    "exact": 9,
+    "overlap": 9,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "stage": {
+    "gold": 11,
+    "pred": 11,
+    "exact": 11,
+    "overlap": 11,
+    "exact_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "overlap_PRF": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "micro_entities": {
+   "gold": 0,
+   "pred": 1,
+   "exact_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "overlap_PRF": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "micro_structure": {
+   "gold": 173,
+   "pred": 163,
+   "exact_PRF": [
+    1.0,
+    0.942,
+    0.97
+   ],
+   "overlap_PRF": [
+    1.0,
+    0.942,
+    0.97
+   ]
+  }
+ }
+]

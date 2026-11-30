@@ -1,0 +1,110 @@
+{
+ "ko-knote-03": {
+  "blocks": 58,
+  "status": {
+   "tagged": 58
+  },
+  "first_answer_failures": 0,
+  "kinds": {},
+  "examples": []
+ },
+ "ko-knote-15": {
+  "blocks": 122,
+  "status": {
+   "tagged": 61,
+   "repaired": 61
+  },
+  "first_answer_failures": 24,
+  "kinds": {
+   "other": 2,
+   "not well-formed": 22
+  },
+  "examples": [
+   {
+    "block": 121,
+    "problems": [
+     "delete: source '의' -> output '' (context: …는뇌일혈로죽었다는한방의의진단으로공동묘지로가져갔…)"
+    ]
+   },
+   {
+    "block": 10,
+    "problems": [
+     "insert: source '' -> output '\"' (context: …이나밥처먹구그걸못치워.…)"
+    ]
+   },
+   {
+    "block": 62,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 200 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 63,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 169 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 64,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 171 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 65,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 170 (<string>, line 1)"
+    ]
+   }
+  ]
+ },
+ "ko-knote-28": {
+  "blocks": 99,
+  "status": {
+   "tagged": 76,
+   "repaired": 23
+  },
+  "first_answer_failures": 11,
+  "kinds": {
+   "not well-formed": 11
+  },
+  "examples": [
+   {
+    "block": 17,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 255 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 20,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 247 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 21,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 169 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 23,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 177 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 24,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 217 (<string>, line 1)"
+    ]
+   },
+   {
+    "block": 28,
+    "problems": [
+     "XML not well-formed: Opening and ending tag mismatch: p line 1 and wrap, line 1, column 210 (<string>, line 1)"
+    ]
+   }
+  ]
+ }
+}

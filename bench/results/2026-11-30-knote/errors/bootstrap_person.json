@@ -1,0 +1,46 @@
+{
+ "Water_person_reference": {
+  "diff": 0.092,
+  "ci95": [
+   0.022,
+   0.159
+  ],
+  "share_le_0": 0.003,
+  "paragraphs": 105,
+  "F1_agent": 0.827,
+  "F1_baseline": 0.736
+ },
+ "development_person_reference": {
+  "diff": 0.164,
+  "ci95": [
+   0.12,
+   0.211
+  ],
+  "share_le_0": 0.0,
+  "paragraphs": 435,
+  "F1_agent": 0.706,
+  "F1_baseline": 0.542
+ },
+ "Salt_person_reference": {
+  "diff": 0.133,
+  "ci95": [
+   0.101,
+   0.163
+  ],
+  "share_le_0": 0.0,
+  "paragraphs": 340,
+  "F1_agent": 0.721,
+  "F1_baseline": 0.588
+ },
+ "Sorrows_person_reference": {
+  "diff": 0.016,
+  "ci95": [
+   0.0,
+   0.032
+  ],
+  "share_le_0": 0.022,
+  "paragraphs": 733,
+  "F1_agent": 0.9,
+  "F1_baseline": 0.883
+ }
+}

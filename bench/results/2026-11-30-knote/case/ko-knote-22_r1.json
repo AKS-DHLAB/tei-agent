@@ -1,0 +1,67 @@
+{
+ "id": "ko-knote-22",
+ "run": "1",
+ "instruction": "In this project the first-person narrator (나, 내, 난, 날) is a named character: tag every narrator reference as persName with the narrator's registry id, not as rs. Record this as a project rule, apply it to the whole text and report the counts before and after.",
+ "before": {
+  "kept": true,
+  "entities": [
+   0.483,
+   0.508,
+   0.495
+  ],
+  "persName": [
+   0.767,
+   0.418,
+   0.541
+  ],
+  "rs": [
+   0.466,
+   0.486,
+   0.476
+  ],
+  "counts": {
+   "persName": 30,
+   "rs": 73
+  }
+ },
+ "after": {
+  "kept": true,
+  "entities": [
+   0.552,
+   0.58,
+   0.566
+  ],
+  "persName": [
+   0.696,
+   0.873,
+   0.774
+  ],
+  "rs": [
+   0.676,
+   0.329,
+   0.442
+  ],
+  "counts": {
+   "persName": 69,
+   "rs": 34
+  }
+ },
+ "seconds": 29.3,
+ "calls": 15,
+ "actions": [
+  "get_status",
+  "get_project_rules",
+  "show_registry",
+  "find_markup",
+  "find_markup",
+  "set_project_rules",
+  "apply_instruction",
+  "find_markup",
+  "find_markup",
+  "find_markup",
+  "show_blocks"
+ ],
+ "reply": "적용 결과를 보고합니다.\n\n**규칙 등록**: 프로젝트 규칙에 `1인칭 서술자(나, 내, 난, 날)는 rs가 아니라 persName ref=\"#narrator\"로 태깅한다`를 추가했습니다. (기존 규칙에 이미 같은 취지 항목이 있었고, 이번에 명시적으로 보강되었습니다.)\n\n**전후 수치**\n\n| 항목 | 이전 | 이후 |\n|---|---|---|\n| `rs` (나·내·난·날) | 35 | **0** |\n| `persName ref=\"#narrator\"` | 25 | **64** |\n| 전체 `persName` | 30 | 69 |\n| 전체 `rs` | 73 | 34 |\n\n예시: block 1 `<rs type=\"person\" ref=\"#narrator\">나</rs>` → `<persName ref=\"#narrator\">나</persName>`, block 3의 `내`, block 41의 `나`도 동일하게 전환되었습니다.\n\n**확인이 필요한 사항 하나**: 적용 과정에서 서술자 대명사 목록에 없던 **`우리`가 4건** `persName ref=\"#narrator\"`로 새로 태깅되었습니다(block 70에 2건, 73, 79). 원래는 미태깅 상태였습니다.\n\n- `우리`는 복수형이라 서술자 단독 지시가 아니고, 감방 동료들을 포함하는 집합적 지시로 보입니다.\n- 제안: 이 4건을 `rs type=\"group\"`(또는 미태깅으로 되돌리기)으로 바꾸고, 규칙에는 \"우리는 서술자 persName에 포함하지 않는다\"를 명시하는 것이 안전합니다.\n\n어느 쪽으로 할까요? (a) `rs type=\"group\"`으로 변경, (b) 태그 제거, (c) 그대로 유지.",
+ "valid_after": true,
+ "project_rules": "e=\"person\" ref=\"#…\". 첫 언급만이 아니라 모든 언급을 태깅한다.\n- 조사와 호칭 접미사(씨, 군, 님)는 태그 밖에 둔다.\n\n## 발화\n- 모든 said에 who, aloud, direct를 적는다. 실제로 한 말은 aloud=\"true\", 생각·독백은 aloud=\"false\".\n- 따옴표는 said 밖에 둔다.\n\n## 시간·수량\n- date: 날짜뿐 아니라 계절(봄, 겨울), 상대 날짜(오늘, 이튿날, 그믐), '몇 해 전' 같은 표현도 date로 태깅한다. @when은 정확히 확정될 때만 쓴다.\n- time: 하루의 때(밤, 새벽, 아침, 점심때, 저녁)도 time으로 태깅한다.\n- measure: 금액·길이·넓이뿐 아니라 나이(열다섯 살 → type=\"age\")와 기간(서너 달, 하루 종일 → type=\"duration\")도 measure로 태깅한다.\n\n## 언어\n- 한자 병기는 foreign xml:lang=\"zh\"로 태깅하고, 괄호는 태그 밖에 둔다: 고절(<foreign xml:lang=\"zh\">苦節</foreign>).\n- 1인칭 서술자(나, 내, 난, 날)는 rs가 아니라 persName ref=\"#narrator\"로 태깅한다."
+}

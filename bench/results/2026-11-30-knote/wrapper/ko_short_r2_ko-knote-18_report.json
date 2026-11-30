@@ -1,0 +1,32 @@
+{
+ "label": "ko_short_r2",
+ "id": "ko-knote-18",
+ "chunks": 3,
+ "seconds": 27.4,
+ "status": {
+  "tagged": 2,
+  "repaired": 1,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 1,
+ "first_problems": [
+  [
+   "The source text was changed:",
+   "your text '학교에서는공부도잘하고,' should read '1학교에서는공부도잘하고,' (whitespace ignored)"
+  ]
+ ],
+ "well_formed": true,
+ "valid": false,
+ "errors": [
+  "Did not expect element head there"
+ ],
+ "text_identical": true,
+ "ent_f1": 0.483,
+ "str_f1": 0.985,
+ "usage": {
+  "prompt": 23138,
+  "completion": 10802,
+  "cached": 22400,
+  "calls": 4
+ }
+}

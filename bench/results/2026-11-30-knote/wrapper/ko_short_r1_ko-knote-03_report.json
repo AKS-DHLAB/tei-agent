@@ -1,0 +1,34 @@
+{
+ "label": "ko_short_r1",
+ "id": "ko-knote-03",
+ "chunks": 4,
+ "seconds": 28.1,
+ "status": {
+  "tagged": 3,
+  "repaired": 1,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 1,
+ "first_problems": [
+  [
+   "The source text was changed:",
+   "your text '촌락에비치었는데기와집에舍廊門열어놓은생원님들은' should read '촌락에비치었는데기와집에사곽문(舍廊門)열어놓은생원님들' (whitespace ignored)",
+   "your text '비치었는데기와집에舍廊門열어놓은생원님들은,濛濛' should read '데기와집에사곽문(舍廊門)열어놓은생원님들은,몽몽' (whitespace ignored)",
+   "your text '廊門열어놓은생원님들은,濛濛한쑥내로蚊群을방비하' should read '門)열어놓은생원님들은,몽몽(濛濛)한쑥내로문군(蚊群' (whitespace ignored)"
+  ]
+ ],
+ "well_formed": true,
+ "valid": false,
+ "errors": [
+  "Invalid attribute when for element date"
+ ],
+ "text_identical": true,
+ "ent_f1": 0.573,
+ "str_f1": 1.0,
+ "usage": {
+  "prompt": 26698,
+  "completion": 9586,
+  "cached": 25088,
+  "calls": 5
+ }
+}

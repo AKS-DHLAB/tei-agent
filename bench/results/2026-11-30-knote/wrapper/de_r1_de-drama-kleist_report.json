@@ -1,0 +1,27 @@
+{
+ "label": "de_r1",
+ "id": "de-drama-kleist",
+ "chunks": 3,
+ "seconds": 10.0,
+ "status": {
+  "tagged": 3,
+  "repaired": 0,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 0,
+ "first_problems": [],
+ "well_formed": true,
+ "valid": false,
+ "errors": [
+  "Did not expect element sp there"
+ ],
+ "text_identical": true,
+ "ent_f1": 0.0,
+ "str_f1": 0.959,
+ "usage": {
+  "prompt": 7601,
+  "completion": 2923,
+  "cached": 384,
+  "calls": 3
+ }
+}

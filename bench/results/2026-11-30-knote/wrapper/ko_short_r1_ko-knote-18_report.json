@@ -1,0 +1,34 @@
+{
+ "label": "ko_short_r1",
+ "id": "ko-knote-18",
+ "chunks": 3,
+ "seconds": 27.5,
+ "status": {
+  "tagged": 2,
+  "repaired": 1,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 1,
+ "first_problems": [
+  [
+   "The source text was changed:",
+   "your text '학교에서는공부도잘하고,' should read '1학교에서는공부도잘하고,' (whitespace ignored)"
+  ]
+ ],
+ "well_formed": true,
+ "valid": false,
+ "errors": [
+  "Invalid attribute when for element date",
+  "Invalid attribute when for element date",
+  "Did not expect element head there"
+ ],
+ "text_identical": true,
+ "ent_f1": 0.482,
+ "str_f1": 0.975,
+ "usage": {
+  "prompt": 23159,
+  "completion": 10790,
+  "cached": 17920,
+  "calls": 4
+ }
+}

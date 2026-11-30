@@ -1,0 +1,37 @@
+{
+ "label": "ko_long_r1",
+ "id": "ko-knote-24",
+ "chunks": 18,
+ "seconds": 78.6,
+ "status": {
+  "tagged": 16,
+  "repaired": 2,
+  "fallback": 0
+ },
+ "first_attempt_changed_text": 2,
+ "first_problems": [
+  [
+   "The source text was changed:",
+   "your text '데리고방으로들어갔다.캉(坑)에있는팡둥의아내인듯' should read '데리고방으로들어갔다.캉〔坑〕에있는팡둥의아내인듯' (whitespace ignored)",
+   "your text '고방으로들어갔다.캉(坑)에있는팡둥의아내인듯한나' should read '고방으로들어갔다.캉〔坑〕에있는팡둥의아내인듯한나' (whitespace ignored)"
+  ],
+  [
+   "The source text was changed:",
+   "your text '.그러나추운것은모르겠고그는시간이지날수록머리에인소' should read '.그러나추운것은모르겠고시간이지날수록머리에인소' (whitespace ignored)"
+  ]
+ ],
+ "well_formed": true,
+ "valid": false,
+ "errors": [
+  "Invalid attribute when for element date"
+ ],
+ "text_identical": true,
+ "ent_f1": 0.501,
+ "str_f1": 0.99,
+ "usage": {
+  "prompt": 107986,
+  "completion": 57455,
+  "cached": 73472,
+  "calls": 20
+ }
+}
